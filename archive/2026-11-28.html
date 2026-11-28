@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年11月28日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年11月28日：Godot 4.8 RC1 发布，功能冻结；Anthropic Skills over MCP 公测；LG UltraView 风挡显示获 PACE Pilot 奖">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年11月28日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年11月28日：Godot 4.8 RC1 发布，功能冻结；Anthropic Skills over MCP 公测；LG UltraView 风挡显示获 PACE Pilot 奖">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-11-28">2026年11月28日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期六</span>
+      <span class="sep" aria-hidden="true"></span><span>12 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Godot 4.8 RC1 发布，功能冻结</h3>
+        <p>11 月 27 日：功能已冻结，官方认为现有项目可以开始集成。渲染方面新增多弹跳环境光遮蔽、按距离加载贴图 mip、屏幕空间接触阴影和原生 Trail3D。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://godotengine.org/article/release-candidate-godot-4-8-rc-1/" target="_blank" rel="noopener noreferrer"><span class="src-label">godotengine.org</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Blender 插件 Curve Sculpt 3D：沿表面曲线雕刻</h3>
+        <p>作者 Mark Kingsnorth。把曲线直接画在模型表面并顺着形体缠绕，再用笔刷扫出分缝、沟槽或花纹；需 Blender 5.2+。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>2D 幻想小镇插画转 3D</h3>
+        <p>作者 Pedro Henrique Placido Silva。为对准固定机位放宽人体尺度；饱和蓝天空光打底，复制更暖、半径更大的太阳做风格化暖色阴影边缘，低处薄雾加噪波面积光做神光。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/turning-whimsical-2d-town-into-cozy-3d-world" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>《Into the Radius 2》苏联砖楼街区拆解</h3>
+        <p>作者 Stanislav Petrushin。Lumen 加原分辨率贴图；阴冷阴天，靠克制的明暗差、空气透视和环境光营造被遗弃的体量感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Anthropic Skills over MCP 公测</h3>
+        <p>11 月 24 日：MCP 服务器可随工具发布工作流说明，Claude 用到时才加载；Tasks 与 Elicitation 正式可用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more" target="_blank" rel="noopener noreferrer"><span class="src-label">claude.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>AgentPolyfill：给现有代理补上 MCP 新能力</h3>
+        <p>作者 Ido Salomon。开源插件，把 MCP Apps、服务器加载 Skill、事件唤醒等新能力补到 Claude Code、Codex 等代理里；实验性社区项目。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/idosal1/status/2125310019805827204" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/idosal1</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/idosal/AgentPolyfill" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/idosal/AgentPolyfill</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>unslop：找出界面里的“AI 味”</h3>
+        <p>给 Claude Code、Codex、Antigravity 的 skill，找出紫渐变、发光、表情符号标签等“AI 味”界面问题，按产品气质逐轮修改。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/heydamir/unslop</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>skill-distill：把成功任务蒸馏成 skill</h3>
+        <p>把一次成功的任务蒸馏成 skill，交给开源权重“学生”模型在干净环境复现，对不上就改 skill。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/sybil-solutions/skill-distill" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/sybil-solutions/skill-distill</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>LG UltraView 风挡显示获 PACE Pilot 奖</h3>
+        <p>11 月 23 日：远距 AR-HUD 与近距 Hover HUD 合进一套光学系统，按情境调整画面大小与信息密度，减少来回对焦。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.lg.com/global/business/insights/mobility/news/20261123-award-lg-ultraview-windshield-display-pace-pilot/" target="_blank" rel="noopener noreferrer"><span class="src-label">lg.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>奥迪专利：从触屏下沿转出的实体按键条</h3>
+        <p>收起时屏幕显示同顺序的数字对照条；仅为专利。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.roadandtrack.com/news/a74510856/audi-patent-physical-buttons-fold-out-from-behind-touchscreen/" target="_blank" rel="noopener noreferrer"><span class="src-label">roadandtrack.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>问界 M8 改款座舱：打包后排乘员体验</h3>
+        <p>舱内灯光、手势任务灯、后排屏幕和放松座椅打包成后排乘员体验。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.drivingvisionnews.com/news/2026/11/26/aito-m8-has-diffuse-lighting-treated-rear-display-relaxation-seating/" target="_blank" rel="noopener noreferrer"><span class="src-label">drivingvisionnews.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>KEPO 名古屋 AUTOMOTIVE WORLD 演示：多通道唤回注意力</h3>
+        <p>仪表与门板氛围灯频闪、座椅低频振动加轻声提示，多通道把注意力拉回路面；展会演示，非量产。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://kepotech.com/automotive-world-nagoya-2026/" target="_blank" rel="noopener noreferrer"><span class="src-label">kepotech.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
