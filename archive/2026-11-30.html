@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年11月30日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年11月30日：绘本质感的 Blender 短片：坐地铁回家的水滴鱼；Claude 当评审、GPT-6.2 Astra 写代码：一个 Python 脚本生成整辆赛车；Unity 中国在上汽座舱巡展：让 AI 智能体直接驱动 3D 引擎">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年11月30日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年11月30日：绘本质感的 Blender 短片：坐地铁回家的水滴鱼；Claude 当评审、GPT-6.2 Astra 写代码：一个 Python 脚本生成整辆赛车；Unity 中国在上汽座舱巡展：让 AI 智能体直接驱动 3D 引擎">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-11-30">2026年11月30日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期一</span>
+      <span class="sep" aria-hidden="true"></span><span>11 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>绘本质感的 Blender 短片：坐地铁回家的水滴鱼</h3>
+        <p>Reddit 用户 Heatwers 除音效外全部在 Blender 里完成，形体柔软圆钝，色彩像儿童绘本插画，讲一条孤独的拟人水滴鱼下班坐地铁回家，这是迷你剧第一集（80 Level 11 月 28 日）。适合参考怎么用低饱和色和软造型把 3D 渲染出手绘感，而不是写实感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Three.js 里可以随意打光的高斯泼溅场景</h3>
+        <p>日本创作者 @seiiiiiiiiiiru 发布的网页演示，约 198 万个高斯点、数据约 300MB，光照可以自由调整，作者注明代码由 Claude Fable 5.2 生成，配乐用 Suno MCP 制作。可重新打光的泼溅场景正好补上了扫描资产“光照烤死”的短板，也说明用 AI 写一个浏览器端 3D 原型的门槛已经很低。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/seiiiiiiiiiiru/status/2126963834485436845" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/seiiiiiiiiiiru</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>用 UE 5.9 做预演，再交给 AI 视频出片</h3>
+        <p>@CoffeeVectors 用 RGB 视频动捕提取一段舞蹈动作，开启自动脚部锁定防止滑步，导入 Unreal Engine 5.9 重新设计机位，再把这段 3D 预演连同参考图交给 Seedance Edit 渲染成片。思路是镜头和动作由 3D 掌控、质感交给生成模型，比纯文生视频更可控，适合做概念片或动效提案。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/CoffeeVectors/status/2126866822175551612" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/CoffeeVectors</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>UE 5.9 的 WebGPU WebXR 首次实测：在设备本地运行</h3>
+        <p>XR 开发者 @iBrews 发布了 Unreal Engine 5.9 的 WebGPU WebXR 冒烟测试，和他以前的像素流方案不同，整个体验在设备本地运行，不需要一台 PC 在后面串流。目前只是早期测试，但浏览器直接打开 UE 做的 XR 场景，对展示 3D 交互原型很有吸引力。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/iBrews/status/2126813153455718467" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/iBrews</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Claude 当评审、GPT-6.2 Astra 写代码：一个 Python 脚本生成整辆赛车</h3>
+        <p>开发者 @_satyam_ai 不用图生 3D、也不手动建模，让 GPT-6.2 Astra 写出 3,693 行 Blender Python 脚本生成一辆赛车，Claude 只负责指挥每一轮并评审渲染图；脚本已开源，粘贴进 Blender 5 运行几秒就出车。作者自述是约 143 万三角面、88% 为四边面的渲染级高模，没有拓扑优化和 LOD，还不能直接进游戏；这种“一个写、一个审”的分工，很适合你同时用 Claude 和 Codex 做硬表面模型。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/_satyam_ai/status/2126713320975847760" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/_satyam_ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/satyam-fp/race-car-from-code" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/satyam-fp/race-car-from-code</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>独立法律检索基准 Prinzbench 1.1：Qwen Q4 Max 没达到宣传水平</h3>
+        <p>维护者 @deredleritt3r 更新榜单：GPT-6.2 Astra 87/99 居首，Gemini 4 Neon（xhigh）78/99，宣称对标 Opus 5.5 和 GPT-6 Astra 的 Qwen Q4 Max 只有 69/99，与 3 月的 GPT-5.4 持平；他还发现 GPT-6.2 的回答短了约 25%。这是个人维护的单一领域基准，但能提醒你厂商自报的跑分要打折看。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/deredleritt3r/status/2127067438483193920" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/deredleritt3r</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>ref-to-pptx：照着参考稿排版，导出可编辑 PPT 的 Codex Skill</h3>
+        <p>中文开源 Skill，上传参考 PDF、PPTX 或截图和讲稿后，先按参考稿的版式和字级生成 HTML 预览并逐页截图核对，再导出可编辑的 PPTX，导出部分依赖开源项目 PPT Master，MIT 协议。仓库 11 月 28 日创建，已有 300 多星；做方案汇报时可以先定好视觉风格，再让 AI 批量出页。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/forguse/ref-to-pptx-skill" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/forguse/ref-to-pptx-skill</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>MLX 准备原生支持 FP8 权重，Mac 本地跑模型更省内存</h3>
+        <p>社区开发者向苹果 MLX 提交 PR，让 DeepSeek、Qwen 等 Hugging Face 上的块缩放 FP8 权重不必在加载时转成 BF16。作者在 16GB M3 上测得 Qwen3-0.6B-FP8 解码从每秒 65.9 提到 96.2 个 token，参数内存从 1137MiB 降到 717MiB；但 PR 尚未合并，另一位测试者发现 M5 上长提示的预填充反而更慢。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/ml-explore/mlx/pull/5017" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/ml-explore/mlx</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/bebuu_ai/status/2127069124690092121" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/bebuu_ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Unity 中国在上汽座舱巡展：让 AI 智能体直接驱动 3D 引擎</h3>
+        <p>《上海汽车报》11 月 29 日报道，上汽“智能座舱及 AI 应用”巡展上，Unity 中国展示一层中间件，让座舱智能体直接操控引擎完成车辆自检、运镜和转场等 3D 表达，用户不用手动操作，就能用 3D 画面看懂车在想什么、做了什么。这意味着 3D HMI 的镜头和动效未来要为 AI 的输出设计，而不只是响应手指点击。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://epaper.shautonews.com/content/2026-11/29/058834.html" target="_blank" rel="noopener noreferrer"><span class="src-label">epaper.shautonews.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>宝马新世代 iX3 广州实拍：按“视觉锥”布置的全景 iDrive</h3>
+        <p>极简座舱围绕驾驶员视线布置四块交互：几乎铺满风挡宽度、可自由配置组件的视平线全景显示，3D 抬头显示，按键只在可用时浮现并带触感反馈的纵辐方向盘，以及紧贴方向盘的向心中控屏。这是把信息层级按视线距离分配的一次完整量产实践，值得对照研究。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cqn.com.cn/auto/content/2026-11/28/content_9182787.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">cqn.com.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>十万元级的车也在做声光联动座舱</h3>
+        <p>新款天籁用升降式散射体做 7.1 声场，256 色氛围灯随音乐律动，配 3D 智控桌面；零跑新款 Lafa5 用 256 色瀑布式氛围灯、透光车窗控制面板和门板迎宾照地灯营造仪式感。灯光与声音联动正在变成平价车标配，接下来比的是联动节奏和情绪设计的品质，而不是参数本身。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://auto.sina.cn/2026-11-29/detail-inkakyke8555145.d.html?vt=4" target="_blank" rel="noopener noreferrer"><span class="src-label">auto.sina.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="http://www.news.cn/auto/20261129/3a238c6e82b84d8cb037cc01222fbe60/c.html" target="_blank" rel="noopener noreferrer"><span class="src-label">news.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-11-28.html" rel="prev"><span class="pager-dir">前一期</span>11月28日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
