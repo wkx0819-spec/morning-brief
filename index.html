@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>3D、AI 与座舱设计早报 · 12月1日</title>
-<meta name="description" content="2026年12月1日：蜘蛛侠宇宙风格的 Blender 短片：地铁里的女孩；Artificial Analysis 上线 AA-3D Showcase：23 个模型同题做 3D 网页；方程豹钛 9：量产车上的折叠收纳方向盘">
+<title>3D、AI 与座舱设计早报 · 12月2日</title>
+<meta name="description" content="2026年12月2日：Borrowed Matter：682 件旅途物件长成一座 41 MB 的珊瑚雕塑；Codex 的 SVG &amp; 3D Design 插件：先出概念图，再变成可编辑矢量和 3D；长安启源 NEVO X：方向盘和中控屏都能收起的“天枢未来座舱”">
 <meta property="og:type" content="article">
-<meta property="og:title" content="3D、AI 与座舱设计早报 · 12月1日">
-<meta property="og:description" content="2026年12月1日：蜘蛛侠宇宙风格的 Blender 短片：地铁里的女孩；Artificial Analysis 上线 AA-3D Showcase：23 个模型同题做 3D 网页；方程豹钛 9：量产车上的折叠收纳方向盘">
+<meta property="og:title" content="3D、AI 与座舱设计早报 · 12月2日">
+<meta property="og:description" content="2026年12月2日：Borrowed Matter：682 件旅途物件长成一座 41 MB 的珊瑚雕塑；Codex 的 SVG &amp; 3D Design 插件：先出概念图，再变成可编辑矢量和 3D；长安启源 NEVO X：方向盘和中控屏都能收起的“天枢未来座舱”">
 <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
@@ -27,8 +27,8 @@
   </div>
     <h1 class="site-title">3D、AI 与座舱设计早报</h1>
     <p class="dateline">
-      <time datetime="2026-12-01">2026年12月1日</time>
-      <span class="sep" aria-hidden="true"></span><span>星期二</span>
+      <time datetime="2026-12-02">2026年12月2日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期三</span>
       <span class="sep" aria-hidden="true"></span><span>12 条</span>
       <span class="badge">最新</span>
     </p>
@@ -49,32 +49,31 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>蜘蛛侠宇宙风格的 Blender 短片：地铁里的女孩</h3>
-        <p>创作者 eunheenini 以《蜘蛛侠：纵横宇宙》和《双城之战》为参照，建模、贴图和动画全在 Blender 完成，手机屏幕的光用 Grease Pencil 画出来，色差在 After Effects 合成时加上（80 Level 11 月 30 日）。值得看的是细节节奏：她转头之前头发先被地铁门口的风吹动，梦幻氛围靠光色和动作的先后关系撑起来。</p>
+        <h3>Borrowed Matter：682 件旅途物件长成一座 41 MB 的珊瑚雕塑</h3>
+        <p>CG 导演 Danil Krivoruchko（Myshli）把一年里在 12 个国家随手拍下的 682 张照片，先用 Nano Banana 生成四视图、再用 Hunyuan 3D 建模，然后在 Houdini 里按拍摄时间把约 3 万个实例长成一座珊瑚状雕塑，高度对应时间，每个国家是一层。网页版没有用 glTF，而是拿 252 个机位的 Redshift 渲染图训练高斯泼溅，保住了次表面散射和全局光照，整座雕塑压到 41 MB 就能在浏览器里环绕、点开单个物件；离线渲染的质感直接搬上网页，这条路很适合做高质感的 3D 展示页。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://80.lv/articles/cool-girl-riding-the-subway-in-spider-verse-inspired-blender-animation" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://radiancefields.com/turning-682-real-objects-into-a-41-mb-splat" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>让平面马赛克壁画“活”起来的 UE 材质拆解</h3>
-        <p>Oday Abuzaeed 没有给前景单独建几何体，而是在 Substance 3D Designer 里额外烘出深度图和横向渐变图，再用 UE 自定义 HLSL 节点按整块马赛克计算阳光扫过，并用 BlackBody 节点给光上色；动画狐狸是翻页贴图，靠同一张深度图做遮挡，玩家走近时还会长出程序化花朵。这种“保住平面图形语言、只借一点空间光照逻辑”的思路，很适合做风格化 3D 界面和动态背景。</p>
+        <h3>Flo-Dynamics：Blender 里的节点式多物理模拟</h3>
+        <p>Rebel Unit 的 VFX 总监 Theodor Flo-Groeneboom 发布 Flo-Dynamics，九种 GPU 求解器覆盖布料、软体、黏稠流体、FLIP 液体、雪沙泥、刚体破碎和烟火，彼此可以互相影响，结果直接交回 Geometry Nodes 和材质，可在 Eevee、Cycles 里实时预览，再烘焙成 USD 或 VDB（CG Channel 12 月 1 日）。附 160 多个预设，个人授权 99 美元；要注意它只支持 Windows、Linux 和 NVIDIA 显卡，Mac 上用不了。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://80.lv/articles/making-an-animated-mosaic-mural-using-substance-3d-unreal-engine" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>spark-shadow：three.js 里的高斯泼溅终于能投实时阴影</h3>
-        <p>开发者 hh-hang 发布 MIT 协议的 spark-shadow 0.1.0，给 Spark 渲染的高斯泼溅加上实时阴影，支持泼溅自阴影，以及泼溅与普通网格之间互相投影，直接沿用 three.js 的平行光、聚光和点光源。README 也写明了局限：大泼溅和半透明区域会有瑕疵，扫描时烘进去的光照去不掉；但扫描场景和建模物体能在网页里共享同一套光影，已经很接近可用的产品展示方案。</p>
+        <h3>Splat Rig：用 Blender 骨骼驱动高斯泼溅</h3>
+        <p>Lennard Michael Strohmeyer 开源的 Splat Rig 0.1.0，让 Blender 骨架像变形网格一样变形高斯泼溅，每个泼溅的朝向、缩放和球谐颜色都会跟着骨骼转，权重画在自动生成的隐藏代理网格上，也能借 Mixamo 自动绑骨并套用动画，导出单帧或逐帧 PLY 给 SuperSplat 和网页查看器。扫描来的人物和物件终于能动起来，静态泼溅可以进入角色和交互演示。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://radiancefields.com/spark-shadow-adds-real-time-gaussian-splat-shadows-to-spark" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/hh-hang/spark-shadow" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/hh-hang/spark-shadow</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://radiancefields.com/splat-rig-lets-blender-armatures-deform-gaussian-splats" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>dashsplat：用特斯拉六路行车记录仪还原一段驾驶场景</h3>
-        <p>Ryan Vogel 开源的 dashsplat 从 Model 3 的六个摄像头画面自行标定相机，把一段 6 分钟、3.3 公里的黎明驾驶重建成可环绕查看的泼溅场景，其中一段用了 408 万个泼溅点，浏览器端基于 three.js 和 Spark。作者称这是 AI 编码代理协作的早期作品，处理一分钟驾驶要数小时算力，多个默认模型仅限非商用；但它展示了用车载摄像头生成 3D 环境的另一条路，可以对照特斯拉 FSD v15 的 Reality View 一起看。</p>
+        <h3>Daybrams 的草地午后：150 小时的 Blender 静谧短片</h3>
+        <p>Daniel Abrams（Daybrams）发布新作：草地上的女孩和猫在溪边休息，溪水里还藏着一个细节；全片在 Blender 里做了约 150 小时，渲染约 48 小时，并附制作拆解（80 Level 12 月 1 日）。他坦言动画不是强项，于是刻意压低动作幅度，把力气放在环境和光照上；少动作、靠光和环境撑氛围，这种取舍对做场景氛围图很有参考价值。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://radiancefields.com/dashsplat-rebuilds-a-tesla-drive-in-gaussian-splats" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://80.lv/articles/you-ll-want-to-live-inside-this-peaceful-blender-animation" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
@@ -86,33 +85,36 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>Artificial Analysis 上线 AA-3D Showcase：23 个模型同题做 3D 网页</h3>
-        <p>12 个命题由 13 家实验室的 23 个模型分别完成，从旧金山上空可驾驶的 F-22 飞行模拟、慢镜头摔碎的红酒杯、酒杯里的果冻折射，到纽约街头巨型机器人大战橘猫；每个模型作为智能体最多跑 1,000 轮、20 小时，可用 GPU、three.js、Rapier 物理、Blender Cycles 和浏览器自测，成品都是能在浏览器里直接操作的 three.js 页面。官方说明这不是跑分，但同一命题横向对比各家模型的 3D 审美和完成度，对你挑选做原型的模型很有参考价值。</p>
+        <h3>Codex 的 SVG &amp; 3D Design 插件：先出概念图，再变成可编辑矢量和 3D</h3>
+        <p>OpenAI Developers 发布 Craig Dennis 的演示，介绍 Codex 插件 SVG &amp; 3D Design：GPT-6.2 Astra 会先请 GPT Image 画一张适合该媒介的参考图，再据此写出可编辑的 SVG 图标、用 JavaScript 驱动的动态插画，以及 3D 场景和参数化 CAD 模型。官方指南建议告诉它图标最小会显示多大，给插画指定套色木刻这类容易转成路径的风格；这正好串起你用 Codex 出图和做实现的两段工作。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/ArtificialAnlys/status/2127547657422086335" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ArtificialAnlys</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://artificialanalysis.ai/3d/explorer?track=showcase" target="_blank" rel="noopener noreferrer"><span class="src-label">artificialanalysis.ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/OpenAIDevs/status/2127908766104621540" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAIDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://learn.chatgpt.com/guides/svg-3d-design" target="_blank" rel="noopener noreferrer"><span class="src-label">learn.chatgpt.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>Codex Cloud 可以自己开浏览器和桌面测试功能</h3>
-        <p>OpenAI Developers 宣布，Codex Cloud 现在能在云端虚拟机里使用浏览器和桌面来开发、测试功能或复现 bug，你可以通过私有预览链接亲自试用做好的网页，或用 SSH 连进去；Plus、Pro 和 Business 用户在新任务里选 Cloud 下的 Default 环境，不接代码仓库也能开始。对用 Codex 做交互原型的你来说，等于它能先自己点一遍再交给你看。</p>
+        <h3>百度开源 Unlimited SVG：0.5B 激活参数把任意图片重绘成可编辑 SVG</h3>
+        <p>百度研究院 12 月 1 日发布 Unlimited SVG，基于 DeepSeek-OCR，把 2048×2048 的图压成 1024 个视觉 token，MoE 每个 token 只激活约 0.5B 参数，能实时生成超过 1 万 token 的复杂 SVG，思路是按结构和空间关系重建图形而不是描像素。MIT 协议，可本地部署，Hugging Face 上已有在线 demo；把截图、草图或概念图转成可改的矢量稿，能省掉一大段手工描图。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/OpenAIDevs/status/2127535412822659537" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAIDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/BaiduResearch/status/2127642642498666781" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/BaiduResearch</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/baidu/Unlimited-SVG" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/baidu/Unlimited-SVG</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>Claude Projects 向 Team 和 Enterprise 开放测试</h3>
-        <p>Claude 官方称，Projects 已在 Team 和 Enterprise 方案中进入 beta：把应答招标书、代码迁移这类大任务交给 Claude，它会拆成多个线程并行推进，是否开启由组织管理员决定。这项能力 9 月先在 Claude Code 里向部分 Pro 和 Max 用户试点，现在进入企业团队，适合把资料整理、方案文档和原型代码放进同一个任务里推进。</p>
+        <h3>Amazon Ergo：美国目前最强的开放权重模型</h3>
+        <p>亚马逊 12 月 1 日发布 Ergo，1.1T 参数 MoE，每 token 激活 55B，上下文 1M，权重已在 Hugging Face 开放，Bedrock 上每百万 token 输入 1 美元、输出 3 美元。官方数据中 DeepSWE 为 74.2%，仅次于 Kimi K3.1 Pro；Artificial Analysis 智能指数给到 38，与 GPT-6.1 Terra（medium）持平，在美国开放权重模型里领先第二名 7 分。它主打软件工程和智能体任务，相当于多了一个便宜的编码代理后端可选。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/claudeai/status/2127510153205608636" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/claudeai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise" target="_blank" rel="noopener noreferrer"><span class="src-label">claude.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/AWSOpen/status/2127891087670878264" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/AWSOpen</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer"><span class="src-label">aboutamazon.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/ArtificialAnlys/status/2127880592868229498" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ArtificialAnlys</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>unprompted：专治 AI 网页“紫粉渐变味”的设计 Skill</h3>
-        <p>这个 MIT 协议的开源项目针对 AI 编码代理常见的紫粉霓虹渐变、发光光斑、三张一样的圆角卡片和低对比表单，给出 40 条反套路规则，并附带 6 套通过 WCAG 对比度校验的视觉原型（如 atelier、ledger、brutalist），还有零依赖的自动审查脚本、对比度修正工具和 MCP 服务。仓库 11 月 29 日创建，已有 400 多星；你让 Claude 或 Codex 出界面时，可以把自己的 DESIGN.md 接进去，减少千篇一律的 AI 审美。</p>
+        <h3>blender-skills：28 个技能让 Claude Code 和 Codex 直接操作 Blender</h3>
+        <p>EL4CTEO/blender-skills 是 MIT 协议的技能包，28 个技能覆盖建模、UV、PBR 材质、烘焙、绑定、动画、渲染、模拟和资产质检，每个脚本都在真实 Blender 里测过；不装 Blender MCP 时代理会在后台跑 Blender，Claude Code 和 Codex 都能从插件市场直接安装，要求 Blender 5.2 LTS 以上。仓库 10 月创建，现有 4,000 多星，12 月 1 日仍在更新，介绍它的推文当天获 1,700 多赞；适合拿来快速搭 3D 原型场景。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://github.com/mocasus/unprompted" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/mocasus/unprompted</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/oliviscusAI/status/2127677576415977571" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/oliviscusAI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/EL4CTEO/blender-skills" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/EL4CTEO/blender-skills</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
@@ -124,37 +126,38 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>方程豹钛 9：量产车上的折叠收纳方向盘</h3>
-        <p>Dezeen 11 月 30 日报道，比亚迪旗下方程豹钛 9 的方向盘按键后轮缘对折并缩进仪表台，约 10 秒完成，只留下中间的气囊，驻车时中控台再展开一张小桌板，配合近乎放平的座椅。实现前提是取消机械转向柱的线控转向，折叠机构用了与比亚迪人形机器人同类的电机；方向盘可以“消失”之后，驾驶态和驻车态的座舱布局和界面都可以分开设计。</p>
+        <h3>长安启源 NEVO X：方向盘和中控屏都能收起的“天枢未来座舱”</h3>
+        <p>长安启源 12 月 1 日在泰国车展首发 NEVO X 概念车，由前大众设计负责人 Klaus Zyciora 主导：方向盘和踏板可以收起，中控屏也能放平，前两排座椅可旋转 180 度，在 4 座和 6 座之间切换，舱内还有数字显示天幕、环绕氛围灯和光疗系统，前门后视镜下方另有显示天气和充电状态的小屏。官方说它不太可能量产，但“真正高级的汽车科技，是懂得不打扰”这个定位加上可以“消失”的屏幕，意味着驾驶态和休息态需要两套不同的界面与灯光逻辑。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/" target="_blank" rel="noopener noreferrer"><span class="src-label">dezeen.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.ithome.com/1/035/374.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://carnewschina.com/2026/12/01/changan-reveals-nevo-x-concept-suv-with-retractable-steering-wheel-and-rotatable-seats/" target="_blank" rel="noopener noreferrer"><span class="src-label">carnewschina.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>讯飞星火智慧座舱 3.0：把声音也纳入整车 AI</h3>
-        <p>科大讯飞发布星火智慧座舱 SparkAuto Space 3.0，让智舱、智驾和音响共享情境，由一个 Master Agent 拆解“找餐厅再订电影票”这类复合需求；声学上用 AI 干湿声分离和空间重定位，把普通立体声实时重建为 7.1.4 全景声，声场分区最高做到双区 30dB 隔离。声音正在从配置项变成交互和情绪表达的一部分，做多感官设计时值得把声场分区和界面状态一起考虑。</p>
+        <h3>比亚迪第三代唐：35.4 英寸远端星环屏和“揽光而居”内饰</h3>
+        <p>易车 12 月 1 日解析第三代唐的设计：内饰主题是“揽光而居”，可触碰区域全部用连续圆角断面和大面积软包，配 127 色环抱式氛围灯和涟漪纹音响网罩；座舱首发“星际双屏”，35.4 英寸远端星环屏显示车速、导航和天气，30 英寸全景巨幕负责影音，UI 加入 AI 萌宠桌面和时光壁纸。把信息推到视线远处的长条屏，对仪表的信息层级和字号都是新命题，值得对照实车看。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.bitauto.com/article/1003115084487/" target="_blank" rel="noopener noreferrer"><span class="src-label">bitauto.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.bitauto.com/article/1003115098277/" target="_blank" rel="noopener noreferrer"><span class="src-label">bitauto.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>面壁智能在广州车展演示随任务生成的座舱界面</h3>
-        <p>《中国汽车报》11 月 30 日报道，面壁智能用 MoE Omni 全模态模型把语音、舱内外视觉和环境信息统一处理，现场演示识别到用户疲惫后自动生成舒适座舱环境卡片、口述日程即时生成行程卡片并随改动同步更新。报道同时指出这些还只是演示，离量产仍有工程化路要走；“界面随任务生长、不再是固定图标桌面”这一方向，会直接改变座舱 UI 组件的设计方式。</p>
+        <h3>奔驰接入 Meta AI 眼镜：车内声音按人、按设备分流</h3>
+        <p>奔驰 12 月 1 日宣布与 Meta 合作，成为首家把 Meta AI 眼镜直接接入车内体验的车企：导航、虚拟助手、短信和私人通话可以走驾驶员的眼镜，音乐和电台继续在座舱音响里播放，切换由车机界面统一管理，明年初起推送到 CLA、C 级纯电、S 级等 MB.OS 车型。座舱声音从全车一起听变成按人按设备分流，做多感官设计时，可穿戴设备也要算作一个输出通道。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://finance.sina.com.cn/wm/2026-11-30/doc-inkapira3492025.shtml" target="_blank" rel="noopener noreferrer"><span class="src-label">finance.sina.com.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://media.mercedes-benz.com/en/article/ee21d51e-2ba4-455c-8134-8b23efe93000" target="_blank" rel="noopener noreferrer"><span class="src-label">media.mercedes-benz.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>DiSTI GL Studio 9.0：仪表 HMI 工具补上 Figma 和 Unity、Unreal</h3>
-        <p>老牌 HMI 开发平台 GL Studio 发布 9.0，新增 Project Variants，可在一个工程里管理不同车型、配置和地区的仪表与中控界面；3D 画布加入智能对齐和吸附，新出 Figma 导出插件，Unity 和 Unreal 集成从示例升级为正式插件，嵌入式 Linux 也支持多点触控和手势。设计稿到量产 HMI 的交接正在缩短，值得关注 Figma 资产能被保留到什么程度。</p>
+        <h3>MarkLines 巴黎车展 HMI 观察：法系借经典语言，德系继续去实体键</h3>
+        <p>MarkLines 12 月 1 日发布巴黎车展 HMI 报告，梳理雪铁龙 2CV 概念、DS N°7、雷诺 Twingo、大众 Polo GTI、奔驰 C 级、理想 L6、小鹏等车型的仪表板演变：法系品牌用经典车型的设计语言回应中国车，2CV 概念把极简内饰和高位显示屏放在一起；德系则是大屏加几乎没有实体按键。正文需付费，但摘要已经把中欧座舱 HMI 的路线分歧说清楚了。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.disti.com/press-releases/disti-announces-gl-studio-9-0" target="_blank" rel="noopener noreferrer"><span class="src-label">disti.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.marklines.com/en/report/rep3106_202611" target="_blank" rel="noopener noreferrer"><span class="src-label">marklines.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
   </section>
   <nav class="pager" aria-label="相邻日期">
-    <a class="pager-older" href="archive/2026-11-30.html" rel="prev"><span class="pager-dir">前一期</span>11月30日</a>
+    <a class="pager-older" href="archive/2026-12-01.html" rel="prev"><span class="pager-dir">前一期</span>12月1日</a>
   </nav>
 </main>
 <footer class="site-footer">
