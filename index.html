@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>3D、AI 与座舱设计早报 · 12月3日</title>
-<meta name="description" content="2026年12月3日：PICO Space Pro 发布：4DGS 演唱会和圆明园高斯泼溅体验；GLM-5.4：首个 Loop Transformer 旗舰，会写 GLSL 搭 3D 场景；中科创达与晶晨推出 V938D 座舱控制器：GPU 原生集成 Kanzi 3D 引擎">
+<title>3D、AI 与座舱设计早报 · 12月4日</title>
+<meta name="description" content="2026年12月4日：HydroFX 2.0 把 GPU 流体求解器送进 Houdini；Ai2 开源 Molmo 3：会估深度、法线和三维框的视觉语言模型；AUMOVIO 推出 Analog meets Digital：把实体指针和触觉控件请回座舱">
 <meta property="og:type" content="article">
-<meta property="og:title" content="3D、AI 与座舱设计早报 · 12月3日">
-<meta property="og:description" content="2026年12月3日：PICO Space Pro 发布：4DGS 演唱会和圆明园高斯泼溅体验；GLM-5.4：首个 Loop Transformer 旗舰，会写 GLSL 搭 3D 场景；中科创达与晶晨推出 V938D 座舱控制器：GPU 原生集成 Kanzi 3D 引擎">
+<meta property="og:title" content="3D、AI 与座舱设计早报 · 12月4日">
+<meta property="og:description" content="2026年12月4日：HydroFX 2.0 把 GPU 流体求解器送进 Houdini；Ai2 开源 Molmo 3：会估深度、法线和三维框的视觉语言模型；AUMOVIO 推出 Analog meets Digital：把实体指针和触觉控件请回座舱">
 <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
@@ -27,8 +27,8 @@
   </div>
     <h1 class="site-title">3D、AI 与座舱设计早报</h1>
     <p class="dateline">
-      <time datetime="2026-12-03">2026年12月3日</time>
-      <span class="sep" aria-hidden="true"></span><span>星期四</span>
+      <time datetime="2026-12-04">2026年12月4日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期五</span>
       <span class="sep" aria-hidden="true"></span><span>10 条</span>
       <span class="badge">最新</span>
     </p>
@@ -49,32 +49,34 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>PICO Space Pro 发布：4DGS 演唱会和圆明园高斯泼溅体验</h3>
-        <p>PICO 12 月 2 日在北京发布 264 克的分体式 MR 头显 Space Pro，同场展示用 4DGS 把真人演出重建成可以走进去的动态三维空间，以及与圆明园合作、把海晏堂和大水法遗址与 1765 年全盛景象并置的高斯泼溅体验《重圆》，发布会幻灯片还演示了用手机绕场一圈拍成 3DGS 空间照片。高斯泼溅开始从技术演示变成消费级头显的主打内容格式，做沉浸展示和空间叙事时可以把它当成正式的交付形态来考虑。</p>
+        <h3>HydroFX 2.0 把 GPU 流体求解器送进 Houdini</h3>
+        <p>80 Level 12 月 3 日报道，Sebastian Schaefer 的 HydroFX 2.0 已上线：新的稀疏求解器只在有水的区域计算，官方称比 1.5 快约两倍、比 1.0 快约四倍，更省显存，结果可复现，并带高质量网格器和 OpenVDB 点输出。同一求解器以单个 SOP 节点进入 Houdini 20.5、21 和 22，支持 Windows 和 Linux，有效授权可免费升级。做产品演示或场景里的水体时，可以在 Houdini 里直接用这套 GPU 求解，不必再在独立软件和流程之间来回倒档。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html" target="_blank" rel="noopener noreferrer"><span class="src-label">leiphone.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://radiancefields.com/pico-space-pro-launches-in-china-with-4dgs-playback" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://storm-vfx.com/" target="_blank" rel="noopener noreferrer"><span class="src-label">storm-vfx.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>SHAPER：DNEG 灯光总监做的免费浏览器灯光与材质工具箱</h3>
-        <p>DNEG 灯光总监 Anthony Cabula 发布免费 Chrome 扩展 SHAPER，可以自定义 IES 灯光分布、生成 RenderMan、Arnold、Karma 的光路表达式、用 50 多个预设做程序化纹理和法线贴图，再在节点着色编辑器里导出 USD、OSL 或 MaterialX，整个工具不到 2 MB，自带 WebGL 预览和路径追踪（80 Level 12 月 2 日）。不用装软件就能快速试灯型和材质，适合概念阶段的光影和质感探索。</p>
+        <h3>TrackLab 公测：在 Nuke 里一键把镜头训成高斯泼溅</h3>
+        <p>Radiance Fields 12 月 3 日报道，Gavin Whittaker 推出面向 Apple Silicon 的免费公测 TrackLab（当前 0.6.7），在 Nuke 的 Tracker 里用 CoTracker3 补点，CameraSolve 节点会输出摄像机、点云和镜头畸变节点，再按一下即可把镜头训成高斯泼溅，官方指南称 HD 素材大约一分钟。结果会带上脚本里的色彩管理（包括 ACES），遮罩中的白色区域会被挖空，适合先做近机位的空间参考，而不是最终渲染；需要 M1 及以上、建议 32 GB 内存，Nuke 17 才能求解和出泼溅，最终产品可能收费。在合成软件里从实拍直接走到可比较的泼溅参考，做实景与 3D 结合时会省不少往返。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://radiancefields.com/tracklab-beta-trains-gaussian-splats-inside-nuke" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/gavdalf/tracklab-beta" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/gavdalf/tracklab-beta</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>向《布利特》致敬的油画风追车短片：让笔触顺着车身流动</h3>
-        <p>做过《战神》过场动画的 Theodore Daley 在 80 Level 拆解 15 秒短片 The Chase：他用 Cinema 4D 和自己开发的 Octane 着色器 YMA Painterly，把 UV 刻意顺着车身肌肉线条和轮胎方向展开，让笔触跟着形体走，每栋楼再实例化 30 到 80 张笔刷 alpha 卡片打散轮廓，配色锁定米白砖墙、水绿玻璃和橙色点缀，并自己写了拖影式运动模糊。把 UV 当作笔触方向来设计，是 3D 画面真正像手绘的关键，做风格化渲染很值得借鉴。</p>
+        <h3>Splat Editor 1.0：在 3ds Max 里用任意网格裁切 V-Ray 泼溅</h3>
+        <p>Anton Grebenkin 发布 Splat Editor 1.0（Radiance Fields 12 月 3 日报道），可在 3ds Max 2025 到 2027 中用盒子、球体、圆柱或任意封闭网格裁切 V-Ray 7 的高斯泼溅，先分析剩余数量，再烘焙成新的 PLY，原文件不会被改写。作者称 45 万个泼溅大约 0.3 秒，0 到 3 阶球谐都会保留，还可把选区转成顶点色网格，用来接阴影、碰撞或对照建模。插件在 Gumroad 上以自定义价格出售，起价 0 美元，目前只支持 Windows。把扫描来的泼溅在渲染器里直接修干净，比导出到外部工具再导回更顺手。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://radiancefields.com/splat-editor-crops-gaussian-splats-in-3ds-max-and-v-ray" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>Splat Stage 2.0 Beta：在 Blender 里把泼溅扫描切成带 LOD 的网格资产</h3>
-        <p>AS Formworks 发布 Splat Stage 2.0.0 Beta（12 月 1 日版本，Radiance Fields 12 月 2 日报道），在 Blender 5.3 里擦除、裁切高斯泼溅后，可以把选区转成 QuadriFlow 四边面网格，烘焙法线贴图、三级 LOD 和凸包碰撞体，一次打包导出 GLB、FBX、OBJ，售价 39 美元。扫描来的真实物件因此能直接进游戏引擎和实时场景，但目前只在 Windows 上测试过，拍摄时的光照也会烘进贴图。</p>
+        <h3>iClone 8.77 内置 Voice Performer：从台词直接出完整面部表演</h3>
+        <p>CG Channel 12 月 3 日报道，Reallusion 的 iClone 8.77 内置 Voice Performer，可从剧本、录音或内置 ElevenLabs 语音生成完整面部动画，不只对口型，还带 7 种情绪标签、12 种表演风格，并自动在对白间隙填入 idle。预览免费，把动画应用到角色以及生成语音都按积分收费；同版本还加了 Texture Brush，可在导入角色上直接修补颜色、粗糙度、法线等通道。做角色预演或批量 NPC 对白时，可以把表演风格当成设计参数来调，而不必先搭动作捕捉。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://radiancefields.com/splat-stage-2-0-0-beta-carves-splats-into-mesh-assets" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer-facial-animation/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://discussions.reallusion.com/t/iclone-8-77-is-now-released-built-in-voice-performer-texture-brush-ai-studio-updates-and-bug-fixes/19000" target="_blank" rel="noopener noreferrer"><span class="src-label">discussions.reallusion.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
@@ -86,28 +88,29 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>GLM-5.4：首个 Loop Transformer 旗舰，会写 GLSL 搭 3D 场景</h3>
-        <p>智谱 Z.ai 12 月 2 日上线 GLM-5.4 API，价格与 GLM-5.3 相同，它把 GLM-5 基座的 28 层循环跑两遍，在 750B 规模上达到官方所说 2T 到 3T 模型的水平，支持图像和视频输入、1M 上下文，官方演示包括用纯数学几何加自定义 GLSL 着色器做交互式 3D 观鸟场景、在 FreeCAD 里建六轴机械臂。Arena 的 Code Arena WebDev 榜给了 1692 分、总第 15，能看 UI 截图又会写着色器，可以作为 Claude、Codex 之外的 3D 原型备选。</p>
+        <h3>Ai2 开源 Molmo 3：会估深度、法线和三维框的视觉语言模型</h3>
+        <p>Ai2 12 月 3 日发布 Molmo 3，同时开放 4B 和 8B 权重、训练数据和代码。它能估计物体距离和表面朝向，在不同视角间对应同一点，还能按自然语言用点、分割掩膜或三维包围盒标定物体。官方评测中，它在点到深度、点到法线上超过 Gemini 4 Argon 和 GPT-6 Astra，不过官方也写明在部分任务上专科模型仍领先。对做 AR、空间交互，或根据照片理解物体该怎么拿、怎么放，这是目前少有的开源三维感知底模，可以先在官方 Playground 里试用。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/Zai_org/status/2127978422441767192" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/Zai_org</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://docs.z.ai/guides/llm/glm-5.4" target="_blank" rel="noopener noreferrer"><span class="src-label">docs.z.ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://x.com/arena/status/2128166903113978057" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/arena</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/allen_ai/status/2128523607835807865" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/allen_ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://huggingface.co/collections/allenai/molmo3" target="_blank" rel="noopener noreferrer"><span class="src-label">huggingface.co</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://allenai.org/blog/molmo3" target="_blank" rel="noopener noreferrer"><span class="src-label">allenai.org</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>蚂蚁开源 Ming-Image-0.2-Design-Layer：把平面插画拆成可编辑透明图层</h3>
-        <p>蚂蚁百灵 12 月 2 日以 MIT 协议开源 Ming-Image-0.2-Design-Layer，能把一张扁平图片拆成带透明通道的 RGBA 图层，既能按头、手臂、翅膀等部位拆角色做 2D 绑骨动画，也能用框选抽出指定物体，官方预览把一张角色插画拆成了 35 个子图层，vLLM-Omni 首日支持。官方验证配置是单张 80GB 显存的 GPU，本地门槛不低，但从概念图直接拿到分层素材，能省掉大量抠图拆层的时间。</p>
+        <h3>Black Forest Labs 发布 FLUX 3.1 Image：三秒出图，可按遮罩精修</h3>
+        <p>Black Forest Labs 12 月 3 日推出 FLUX 3.1 Image，官方称 1MP 约 3 秒、最高 16MP 在约 15 秒内完成生成或编辑，第三方 Elo 比 FLUX 3 Image 上升 14 位，并高于 Nano Banana 2.1。新功能包括画笔遮罩编辑（遮罩外像素保持不动），可用十六进制色值和包围盒精确指定改哪里，还能结合最多 10 张参考图保持人物和产品一致；开发者可选 fast（1MP 每张 0.015 美元）或 quality（0.030 美元）。做概念图和产品可视化时，可以快速改局部材质和颜色，而不必整张重出。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/AntLingAGI/status/2128099860029259904" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/AntLingAGI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer" target="_blank" rel="noopener noreferrer"><span class="src-label">huggingface.co</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/bfl_ai/status/2128552176729694556" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/bfl_ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener noreferrer"><span class="src-label">bfl.ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>Ai2 开源 MolmoWeb 2：看截图、自己点网页的视觉代理</h3>
-        <p>Ai2 12 月 2 日发布视觉网页代理 MolmoWeb 2，4B、9B、27B 三档权重连同训练数据和训练代码一起开放，在真实网站上做强化学习后，27B 在 Online-Mind2Web 上的成功率从 64.8% 提到 75.3%。它靠看屏幕完成点击、输入、滚动的多步任务，可以拿来自动走一遍网页原型的关键流程，当作可用性走查的第一道筛子。</p>
+        <h3>MiniMax 发布 M4：原生多模态旗舰，演示直接写 Blender 和三维网页</h3>
+        <p>MiniMax 12 月 3 日发布 M4，总参数 2.74 万亿、每 token 激活 660 亿，上下文 100 万 token，API 已上线，官方报价输入 0.8 美元/百万 token、输出 3.1 美元/百万 token。官方演示包括用代码重建圣保罗大教堂、把三千多个零件的机器狗导入 Blender 做拆解动画，以及用高斯泼溅搭可走的三维校园；权重需完成安全评估后开源，官方称争取几周内放出。可以先把它当作 Claude、Codex 之外的三维和交互原型备选，在 API 里试，不必等权重。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://x.com/allen_ai/status/2128163475713106245" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/allen_ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/allenai/molmoweb" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/allenai/molmoweb</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/MiniMax_AI/status/2128508504067436763" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/MiniMax_AI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener noreferrer"><span class="src-label">minimax.io</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/MiniMax-AI/MiniMax-M4</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
@@ -119,31 +122,31 @@
     </header>
     <ol class="items">
       <li class="item">
-        <h3>中科创达与晶晨推出 V938D 座舱控制器：GPU 原生集成 Kanzi 3D 引擎</h3>
-        <p>晶晨半导体和中科创达 12 月 2 日联合发布基于 6nm 车规芯片 V938D 的智能座舱控制器，Mali GPU 原生集成 Kanzi 3D 引擎负责多屏 3D HMI 渲染，NPU 跑驾驶员和乘员监测，HiFi5 DSP 负责多音区拾音和主动降噪，还支持与氛围灯、座椅、空调的场景化联动。实时 3D 界面被做进主打性价比的芯片方案里，中低价位车型也有机会用上 3D 仪表和场景动效，设计时值得更早和芯片、引擎方一起定性能预算。</p>
+        <h3>AUMOVIO 推出 Analog meets Digital：把实体指针和触觉控件请回座舱</h3>
+        <p>AUMOVIO 12 月 3 日公布将在 CES 2027 展示的座舱概念 Analog meets Digital：仪表用带 microLED 的金属质感实体指针叠在可变内容的数字表盘上，换挡、驾驶模式和迎宾都可以靠指针动画和颜色来说话，这一方案还拿到了 2027 德国设计奖。12.8 英寸 OLED 中控在玻璃下沿做了蚀刻哑光纹理和微珠音量滑条，并嵌入两颗触觉旋钮；贯穿座舱的电子墨水屏不背光、换画面才耗电，停驶后图案也还在，观感接近纸面插画。这是把实体操作的确定感和数字界面的可变性合在一起的完整视觉语言，做座舱质感和安全感设计时很值得对照。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.xcc.com/news/detail/5577014" target="_blank" rel="noopener noreferrer"><span class="src-label">xcc.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.einpresswire.com/article/959960506/thundersoft-amlogic-collaborate-on-cost-effective-automotive-grade-smart-cockpit-controller-built-on-amlogic-v938d-soc" target="_blank" rel="noopener noreferrer"><span class="src-label">einpresswire.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.aumovio.com/en/company/press/press-releases/20261203-analoguemeetsdigital.html" target="_blank" rel="noopener noreferrer"><span class="src-label">aumovio.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>未来黑科技拿下迈凯伦新车 HUD 量产定点</h3>
-        <p>盖世汽车 12 月 2 日报道，AR-HUD 供应商未来黑科技（FUTURUS）获得迈凯伦全新车型的量产定点，这是它的首个海外项目，具体车型、HUD 形态和量产时间都未披露；这家公司自研 AR Kernel 空间计算引擎，让虚拟信息贴合真实道路，截至 2025 年 HUD 累计交付已超过 100 万台。国产 AR-HUD 进入超跑供应链，说明风挡上的空间化信息设计正从国内品牌走向海外豪华品牌。</p>
+        <h3>智己 LS9 公布内饰官图：改回圆形方向盘和 30 英寸 6K 贯穿屏</h3>
+        <p>智己 12 月 3 日公布全新 LS9 内饰官图，新车将于 12 月 10 日亮相。中控布局从此前的非传统方案改回更常见的一体式贯穿屏：保留 10.17 英寸主驾仪表，中控与副驾合成一块 30 英寸 6K 全景屏，方向盘改回传统圆形，二排仍有娱乐屏和零重力座椅，前排靠背放倒后可与二排连成近乎平整的空间。座舱芯片为骁龙 8797，并接入千问大模型驱动的 IM Claw 智能体，还配 B&amp;O 音响。这次改款把视觉重心重新放到一块横向大屏上，等于承认此前的非常规布局没有被广泛接受，做量产座舱时“独特”和“好用”之间的取舍很值得看。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://auto.gasgoo.com/news/202612/2I70479839C601.shtml" target="_blank" rel="noopener noreferrer"><span class="src-label">auto.gasgoo.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.ithome.com/1/036/604.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkawezz2209197.shtml" target="_blank" rel="noopener noreferrer"><span class="src-label">finance.sina.com.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
       <li class="item">
-        <h3>LEPAS 公布 LEX 平台：按视觉、听觉、触觉、嗅觉组织座舱体验</h3>
-        <p>奇瑞旗下高端新能源品牌 LEPAS 12 月 2 日为明年进入欧洲预热，公布 LEX 智能平台：以 L8 为例，15.6 英寸 2.5K 屏和 540° 全景影像负责视觉，24K 金高音扬声器加主动降噪负责听觉，智能香氛在乘客上车时自动开启、长途中自动调节，座椅提供多种按摩、通风和加热。把座舱配置按感官通道而不是按功能清单来组织，是多感官设计的直接案例，香氛随行程变化的逻辑也值得参考（链接为丹麦语通稿）。</p>
+        <h3>FORVIA 将在 CES 2027 首发可白标的 Appning 座舱体验</h3>
+        <p>Automotive World 12 月 3 日报道，FORVIA 将在明年 1 月的 CES 首发 Appning Cockpit Experience：车企可以直接拿一套已集成导航、语音和 AI 智能体、以及 300 多款通过认证的应用的座舱体验，套上自己的品牌。报道还提到 FORVIA HELLA 将展示带增强现实的 3D 抬头显示，智能座椅用最多 16 个传感单元加 AI 调节形状和软硬。座舱体验开始被包装成可换皮的完整产品，品牌差异会更多落在视觉语言和多感官编排上，而不是从零自研一整套应用框架。</p>
         <ul class="sources" aria-label="来源">
-          <li><a href="https://www.einpresswire.com/article/960198697/lepas-intelligente-lex-platform-giver-liv-til-elegant-mobilitet-gennem-en-oplevelse-for-alle-sanser" target="_blank" rel="noopener noreferrer"><span class="src-label">einpresswire.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.automotiveworld.com/news/forvia-to-premiere-appning-cockpit-experience-at-ces-2027/" target="_blank" rel="noopener noreferrer"><span class="src-label">automotiveworld.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </li>
     </ol>
   </section>
   <nav class="pager" aria-label="相邻日期">
-    <a class="pager-older" href="archive/2026-12-02.html" rel="prev"><span class="pager-dir">前一期</span>12月2日</a>
+    <a class="pager-older" href="archive/2026-12-03.html" rel="prev"><span class="pager-dir">前一期</span>12月3日</a>
   </nav>
 </main>
 <footer class="site-footer">
