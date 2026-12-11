@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月11日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月11日：Unreal Engine 5.9 正式版：高斯泼溅进关卡，Claude Code 和 Codex 直接接进编辑器；Claude Duet 结束研究预览：主动干活的工作代理向 150 多个国家开放；玛莎拉蒂 Tridente 概念车：方向盘和仪表合成一件雕塑，屏幕用时才出现">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月11日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月11日：Unreal Engine 5.9 正式版：高斯泼溅进关卡，Claude Code 和 Codex 直接接进编辑器；Claude Duet 结束研究预览：主动干活的工作代理向 150 多个国家开放；玛莎拉蒂 Tridente 概念车：方向盘和仪表合成一件雕塑，屏幕用时才出现">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-11">2026年12月11日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期五</span>
+      <span class="sep" aria-hidden="true"></span><span>9 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Unreal Engine 5.9 正式版：高斯泼溅进关卡，Claude Code 和 Codex 直接接进编辑器</h3>
+        <p>Epic 12 月 10 日发布 UE 5.9：实验性的高斯泼溅支持把 PLY 或 SPZ 扫描直接拖进关卡，带簇剔除、动态 LOD 和 Niagara 控制；Unreal Assistant 可以把 Claude Code、Codex、Cursor 或 OpenCode 接进编辑器读场景、改材质和蓝图，Unreal Canvas 用自带的模型密钥在编辑器里出概念图、视频和网格，新 EULA 还允许公开分发改过的引擎源码。实景扫描和手工资产放进同一个场景，再让熟悉的代理帮忙搭 UI 和调材质，做座舱或空间原型的链路又短了一截（这些功能多为实验性，不建议直接上生产）。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274" target="_blank" rel="noopener noreferrer"><span class="src-label">forums.unrealengine.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://radiancefields.com/unreal-engine-5-9-ships-experimental-gaussian-splats" target="_blank" rel="noopener noreferrer"><span class="src-label">radiancefields.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/UnrealEngine/status/2131063610181087325" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/UnrealEngine</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Godot 4.8 正式发布：内置拖尾特效、可视化着色器节点组、UI 音效</h3>
+        <p>Godot 12 月 10 日发布 4.8 稳定版，400 位贡献者两千多次提交：新增 Trail3D 节点做剑光、火球拖尾，VisualShader 支持节点组和子图，加入纹理 mip 流式加载，主题里还能给按钮等控件的常见事件配音效。可视化着色器能打包复用、界面交互能直接带声音，用开源引擎做带动效和音效反馈的 HMI 原型更顺手了。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://godotengine.org/releases/4.8/" target="_blank" rel="noopener noreferrer"><span class="src-label">godotengine.org</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/godotengine/status/2131136898437427203" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/godotengine</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>被植物吞没的未来城市：UE5 里的沼泽水面与雾气层次</h3>
+        <p>80 Level 12 月 10 日刊出环境美术 Sadik Haque 的毕业作品 Fishing with an Old Friend，灵感来自《最后生还者》和 Simon Stålenhag：他实地看沼泽里藻类、浮萍和碎石怎么叠在一起，水面用 Single Layer Water 加顶点绘制混合三种纹理，雾气是体积雾叠手绘云片，再用阴天 HDRI 加几盏边缘光拉出层次，最后在 DaVinci 里轻推蓝绿。整篇讲的是“层叠”：大气、植被和材质一层层压出氛围，对做有情绪的三维场景和配色很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/building-an-overgrown-futuristic-city-in-unreal-engine-5/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Claude Duet 结束研究预览：主动干活的工作代理向 150 多个国家开放</h3>
+        <p>Anthropic 12 月 10 日宣布 Claude Duet 取消候补名单，Pro、Max、Ultra 和 Team 用户可在 iOS、安卓、Mac 和网页使用（欧洲经济区、英国和瑞士暂不可用），发布帖约 1.9 万赞。它默认跑 Opus 5.5，自带云端电脑和浏览器，会主动查看邮件和日历、每天早上发简报，能根据会议纪要做幻灯片或网页原型，现在请求审批的次数少了约三分之一，发邮件、付款这类关键操作仍会先问你。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/claudeai/status/2131090969177334183" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/claudeai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer"><span class="src-label">claude.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Qwen-SVG：图像、动画、文字和声音都写成一份 SVG 代码</h3>
+        <p>阿里通义 12 月 10 日发布 Qwen-SVG（帖子约 8000 赞），用路径和渐变画图、用关键帧做动画、用文本和笔顺路径写字，连语音和音乐也编码成余弦系数，所有内容写进同一份 SVG，浏览器打开就能有声播放。生成结果按物体和部件分组，能直接改某个形状或颜色，比黑盒像素更适合做可编辑的图标和动效；目前仓库只放了说明和技术报告，还没有权重。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/Alibaba_Qwen/status/2130971078004724007" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/Alibaba_Qwen</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/QwenLM/Qwen-SVG</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>antfu 开源 sketch-svg-match：随手画几笔，从上万个图标里找最像的</h3>
+        <p>Vue 和 Vite 核心成员 Anthony Fu 12 月 10 日开源这个零依赖 TypeScript 库（MIT），从他的图标站 Icônes 里拆出来：手绘笔画或现成 SVG 进来，用轮廓特征匹配，约 2 毫秒搜完 1.6 万个图标，线性、填充和双色图标都能一起比，全程不用 AI 模型。做界面时想找一个“大概长这样”的图标，或者给自己的图标库做草图检索，都可以直接拿来用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/antfu7/status/2130833660001788167" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/antfu7</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/antfu/sketch-svg-match" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/antfu/sketch-svg-match</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>玛莎拉蒂 Tridente 概念车：方向盘和仪表合成一件雕塑，屏幕用时才出现</h3>
+        <p>玛莎拉蒂 12 月 10 日在摩德纳发布 Tridente 概念车，内饰致敬 1971 年 Boomerang：方向盘和仪表台合成一个伸向驾驶者的整体，机械钥匙启动后中央通道才升起旋钮和品牌时钟，可收起的屏幕用完就藏回去，滚花金属小圆柱旋钮带着老式音响和机械表的手感。赤褐色皮革、Alcantara 配真金属，中央通道金属的渐变越靠近仪表越冷，是“按需出现的科技”这一思路很完整的一次示范。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-tridente-concept-car" target="_blank" rel="noopener noreferrer"><span class="src-label">maserati.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/" target="_blank" rel="noopener noreferrer"><span class="src-label">designboom.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>新款捷尼赛思 G90：从仪表台顶部垂下来的“瀑布”OLED 屏</h3>
+        <p>Auto Express 12 月 10 日报道新 G90 内饰：驾驶者面前是三圆表，复杂导航交给 HUD，中控是一块从仪表台上沿弯下来、悬在中控区上方的可收起 OLED 屏，下方实体旋钮里嵌了一块小屏，可当时钟或音量，两侧按键用真铝和玻璃。豪华车不再比谁的屏更大，而是在屏幕形态、收放动作和实体材质上做文章，值得对照奔驰贯穿屏的路线一起看。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.autoexpress.co.uk/genesis/g90/371131/new-genesis-g90-revealed-world-first-retractable-waterfall-display" target="_blank" rel="noopener noreferrer"><span class="src-label">autoexpress.co.uk</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>吉利与 Unity 中国共建研究中心：做座舱空间智能体和 2D 加 3D 渲染</h3>
+        <p>汽车产经网 12 月 10 日报道，吉利汽车研究院与 Unity 中国在上海签约成立联合研究中心，三条方向是：智能体记忆驱动的千人千面生成式 UI 与 AI 3D 空间交互评价体系，2D 结合 3D 的空间渲染、空间音频与多感官联动，以及主动感知、主动建议的关怀服务，后续还会出白皮书和行业标准。实时引擎正在从“画仪表”变成座舱交互的底层，做 3D HMI 的设计评价方法也会随之变化。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.autoreport.cn/zonghexinwen/20261210/09115324966.html" target="_blank" rel="noopener noreferrer"><span class="src-label">autoreport.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-10.html" rel="prev"><span class="pager-dir">前一期</span>12月10日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
