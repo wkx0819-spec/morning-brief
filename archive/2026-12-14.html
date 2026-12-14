@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月14日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月14日：在 UE 里复刻《Arcane》的绘画感场景：刻意扭曲形体，用手绘贴图控制阴影；OpenAI 发布 GPT-6.3 Astra：主打编码、专业工作和设计，原生理解音频和视频；玛莎拉蒂全新 Levante 内饰官图：中控屏可升降、可旋转，不用时藏进仪表台">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月14日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月14日：在 UE 里复刻《Arcane》的绘画感场景：刻意扭曲形体，用手绘贴图控制阴影；OpenAI 发布 GPT-6.3 Astra：主打编码、专业工作和设计，原生理解音频和视频；玛莎拉蒂全新 Levante 内饰官图：中控屏可升降、可旋转，不用时藏进仪表台">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-14">2026年12月14日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期一</span>
+      <span class="sep" aria-hidden="true"></span><span>11 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>在 UE 里复刻《Arcane》的绘画感场景：刻意扭曲形体，用手绘贴图控制阴影</h3>
+        <p>80 Level 12 月 11 日刊出环境美术 Juyeon Lee 的拆解：他直接研究动画原片，按前景、中景、背景分别找参考；一开始按真实比例搭建筑，氛围总差一口气，于是改用 FFD 变形刻意扭曲形体，让构图服从镜头。资产多用中模保留绘画感，阴影形状靠法线贴图和手绘细节控制，避免细碎几何投下太多碎影，再用太阳角度把场景从白天推到黄昏，连电车何时亮灯都有安排。对做风格化三维界面或场景的人来说，这是“用 3D 做出手绘质感”的一套完整思路。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>程序化生成中国城市住宅楼：Houdini、UE5 插件与做旧材质系统</h3>
+        <p>80 Level 12 月 12 日介绍首席技术美术 Andrea Riccardi 的个人项目：用程序化生成器还原中国城市里规模巨大、重复又充满生活细节的住宅高楼，阳台、空调外机和管道的摆放都交给生成流程。他为此写了一个 UE5 的 C++ 插件，配合 Houdini 做程序化几何和贴图、PCG 摆放资产；材质系统在“基础”和“混合”两版材质之间过渡，由顶点烘焙的遮蔽信息和插件生成的逐栋污渍贴图驱动，能做出被污渍染色的瓷砖这类效果。城市背景和座舱场景里的建筑资产，都可以参考这种“生成加分层做旧”的做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>MANI NPR：Netflix 动画工作室表面艺术家做的 Blender 风格化着色工具箱</h3>
+        <p>80 Level 12 月 11 日报道，Netflix Animation Studios 的表面艺术家 Mani Salguero 发布 MANI NPR，定位不是某一种固定卡通效果，而是可以自由组合的“瑞士军刀”。它能分别调阴影、中间调、高光、高光反射和轮廓光，支持 Grease Pencil Line Art 和反向外壳两种描边，可用自定义动漫面部法线简化脸部明暗而不改几何，还能叠加排线、半调网点和网点纸，或只对指定区域、材质、物体施加效果。做插画感、漫画感的三维渲染时，可以少花时间搭节点，多花时间试风格；注意它只支持 EEVEE。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Cloud Lab：浏览器里实时渲染体积云，八种云形配七套灯光</h3>
+        <p>开源项目 Cloud Lab 于北京时间 12 月 13 日凌晨在 GitHub 建库，是一个基于 WebGL 2 的实时体积云渲染器：可以飞进一团按种子生成的云里，沿云缘移动光源，或切开密度场看剖面。八种云形和七套灯光相互独立，从银色逆光换到月光，种子、机位和风的相位都不变，另有日落飞行和短片模式。体积光、边缘透光和云的体积感对氛围背景和三维场景打光很有启发，渲染引擎无需构建步骤即可复制到静态网页里使用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/lovisdotio/cloud-lab</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://cloud-lab-lovis.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="src-label">cloud-lab-lovis.vercel.app</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>OpenAI 发布 GPT-6.3 Astra：主打编码、专业工作和设计，原生理解音频和视频</h3>
+        <p>OpenAI 于北京时间 12 月 12 日凌晨发布新旗舰 GPT-6.3 Astra，官方发布帖约 9 万赞，称它能端到端完成以往模型做不到的东西，连发布视频也由它自己制作。OpenAI Devs 表示它已在 Codex 和 API 上线，是目前最快的旗舰模型；Plus、Pro、Business 用户在同一套餐下的用量是 GPT-6.2 Astra 的 3 倍。Arena 同日宣布 Astra（Max）以 1829 分登上 Code Arena: WebDev 榜首，比 6.2 高 57 分。做网页原型和视觉设计的人，这周末的大量实测都围绕它展开。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/OpenAI/status/2131466959531442389" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/OpenAIDevs/status/2131467777986945381" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAIDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/arena/status/2131473765905363080" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/arena</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Simon Willison 实测：Astra 擅长用代码做视频和 3D 建模</h3>
+        <p>Simon Willison 12 月 13 日发长文复盘：Astra 做一段 30 秒动画时，先用图像生成工具出 6 张参考图，再写了 1635 行 C++ 自制动画引擎，配上流体模拟的眼泪、代码生成的硬币和纸币，旁白和配乐也由脚本合成。他让 Codex 里的 Astra 调用 Blender 做一只写实的鸮鹦鹉短片，首帧羽毛很出色，但播放时脸部和身体的动作衔接不好，而且它只建了镜头里看得到的部分。他也提到 Astra 做游戏项目时有一种很明显的偏好审美，并汇总了网友用它做的 Three.js 花园、Blender 复原的旧金山 Sutro Baths 等作品，适合当作能力边界的参考。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener noreferrer"><span class="src-label">simonwillison.net</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/simonw/status/2132238660703842669" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/simonw</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>petergpt 开源 C++ 3D Styles：630 种可复用的代码动画风格</h3>
+        <p>Arena 的 Peter Gostev 北京时间 12 月 12 日发布这个 MIT 协议仓库（帖子约 1300 赞）：每种风格附一段 6 秒短片、一份简短的风格配方和生成它的 C++ 代码，另有 15 部长一些的影片，比如 23 分钟的《Night Shift》短片集。用法是把仓库链接和一个故事交给代理，它会推荐几种风格，选定后改写对应的 C++，先渲染预览检查动态，再输出 MP4 和可编辑代码。因为画面就是代码，可以只改一个动作的时间点而保留镜头里其他内容，是把视觉风格沉淀成可复用资产的好例子。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/petergpt/cpp-3d-styles" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/petergpt/cpp-3d-styles</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/petergostev/status/2131482853779349679" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/petergostev</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>用 Astra 做《蜘蛛侠：平行宇宙》风格的网页摆荡游戏，作者已开源</h3>
+        <p>earthtojake 北京时间 12 月 13 日发帖，说自己让 GPT-6.3 Astra 做一款《蜘蛛侠：平行宇宙》2.5D 绘画风格的摆荡游戏，帖子约 5000 赞，并被 three.js 官方账号转发。他随后开源了仓库 swing（MIT 协议）：开放世界第三人称，场景是黄昏时分绘画风格的布鲁克林，可以在楼间摆荡、沿街俯冲、爬墙，还能乘坐火车、渡轮和空中缆车；整座城市由代码生成，再用 Three.js 自定义着色器画出笔触感。想看 AI 代理能把风格化实时 3D 做到什么程度，可以直接在浏览器里玩。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/earthtojake/status/2131870709098107222" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/earthtojake</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/earthtojake/swing" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/earthtojake/swing</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>玛莎拉蒂全新 Levante 内饰官图：中控屏可升降、可旋转，不用时藏进仪表台</h3>
+        <p>新浪 12 月 12 日报道全新 Levante 内饰官图，新车预计 2028 年亮相：中控屏不用时缩回仪表台，与中控面板融为一体，颜色和氛围灯协调，看起来更像一整块饰板；需要时自动升起，并能左右旋转，兼顾主驾和副驾角度。8 速变速箱换挡杆保留，造型让人联想到一把钥匙；挂入 D 挡后，方形时钟从仪表台顶部升起。延续了 Tridente 概念车“科技按需出现”的思路，可以对照看它如何落到量产车型上。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.sina.cn/gc/article/nkcvpsv4558469.html" target="_blank" rel="noopener noreferrer"><span class="src-label">sina.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>极氪 009 光辉敦煌限定版内饰：手工玑镂旋钮、和田玉按键与苏绣饰板</h3>
+        <p>IT之家 12 月 13 日报道，焕新极氪 009 光辉将于 12 月 17 日上市，官方先公布了限量 99 席的敦煌限定版内饰细节：二排中央扶手上的旋钮以黄铜为基底，用手工玑镂工艺雕琢，雕刻公差标准为 20 微米；另有鸣沙白内饰、细木镶嵌饰板和九色宝石丝路苏绣饰板，和田玉旋钮与按键取自同一块四公斤原石，由苏州玉雕打磨近 400 小时。把传统工艺和天然材质用在旋钮、按键这些手常触碰的地方，是高端座舱用触感和工艺讲文化故事的样本。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.ithome.com/1/041/246.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>小鹏 OTA：“一体化融合桌面”让 3D 车模从桌面到导航一镜到底</h3>
+        <p>新浪 12 月 12 日报道小鹏此次 OTA 的座舱更新：OS 6 换上一体化融合桌面，3D 车模贯穿全局，从桌面切到导航一镜到底，强调视觉连续性；分屏应用可以随手展开或收起，高频设置整合进控制中心。同批上线三款官方萌宠伙伴动态壁纸，各有专属进场动画，也支持上传照片由 AI 生成专属动态壁纸。3D 车模从装饰变成贯穿多个页面的视觉主线，是 3D HMI 在量产车机上的一种具体用法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://k.sina.cn/article_7879996050_1d5af329206801yfl3.html" target="_blank" rel="noopener noreferrer"><span class="src-label">k.sina.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-11.html" rel="prev"><span class="pager-dir">前一期</span>12月11日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
