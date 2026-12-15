@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月15日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月15日：Unity 7 公开 Beta 开启：编辑器换上 CoreCLR，之后每周发布测试版；Claude 可以根据描述生成手机主屏小组件；2026 华舆奖揭晓：座舱竞争从堆配置转向体验，“少低头”成为屏幕布局重点">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月15日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月15日：Unity 7 公开 Beta 开启：编辑器换上 CoreCLR，之后每周发布测试版；Claude 可以根据描述生成手机主屏小组件；2026 华舆奖揭晓：座舱竞争从堆配置转向体验，“少低头”成为屏幕布局重点">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-15">2026年12月15日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期二</span>
+      <span class="sep" aria-hidden="true"></span><span>11 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Unity 7 公开 Beta 开启：编辑器换上 CoreCLR，之后每周发布测试版</h3>
+        <p>Unity 官方人员北京时间 12 月 15 日凌晨在 Unity Discussions 宣布 Unity 7 Beta（Preview）开放测试，之后计划每周发布测试版本。GameFromScratch 同日介绍，Unity 7 是编辑器正式改用 CoreCLR 的版本，有望带来整体性能提升；相比两个月前的 Alpha，这次新增的内容不多，主要有 URP 在阴影级联之间做过渡或抖动的 cascade blend borders，UI Toolkit 可把 Inspector 里的样式字段复制成 USS 声明，以及直接在 GameObject 和 Component 上读写底层实体数据组件的接口。做实时 3D 界面和交互原型的人，可以先关注编辑器性能和 UI Toolkit 的变化。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://discussions.unity.com/t/unity-7-beta-preview-is-now-available/1743981" target="_blank" rel="noopener noreferrer"><span class="src-label">discussions.unity.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://gamefromscratch.com/unity-7-beta-preview-is-here/" target="_blank" rel="noopener noreferrer"><span class="src-label">gamefromscratch.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Substance 3D Designer 16.1：节点图换了新视觉，支持导出 MaterialX、导入 Illustrator 文件</h3>
+        <p>CG Channel 12 月 14 日报道 Adobe 发布 Substance 3D Designer 16.1，这是一次以工作流为主的更新，重做了函数图、FX-Map 图和材质图的视觉设计：节点类型和状态的颜色区分更清楚，禁用、停靠和空节点的标识更明确，选中和悬停状态也重新设计。CG Channel 形容新设计“更鲜艳”，用户评价不一。流程方面，在 16.0 支持 OpenPBR 之后，现在可以在 Explorer 里右键材质图，把输出连同全部贴图（含置换）导出为 .mtlx 文件；也能导入 Illustrator 的 .ai 文件作为位图资源，Bitmap 节点新增了缩放时是否保持比例、对齐位置和填充色的控制。材质要在不同软件和引擎之间保持一致时，MaterialX 导出值得留意。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>显卡上的森林小村：Sysina 的《The World Behind the GPU》</h3>
+        <p>BlenderNation 北京时间 12 月 15 日凌晨刊出斯洛伐克自学 3D 艺术家 Sysina 的幕后拆解。她把自己的 PNY GeForce RTX 5080 建模成一座森林里的微型村落，显卡的三只风扇嵌在木屋和栈桥之间，周围是雾气、水面和密密的绿植。村里有六位守护者，分别对应 CUDA、着色器、光线追踪、超频、清晰度和数字世界探索，各自有按职业设计的服装、工具和房子；建筑统一用木结构、陶瓦屋顶、自然色和铜色细节，旗子上的符号区分身份。把硬件概念翻译成角色和空间叙事，再靠统一的材质语言把它们收在一起，是微型场景做世界观的一个好例子。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/" target="_blank" rel="noopener noreferrer"><span class="src-label">blendernation.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>First Song：一部完全由 WebGL 2 实时绘制的 30 秒海底短片</h3>
+        <p>开源项目 First Song 于北京时间 12 月 14 日上午在 GitHub 建库，是一段 30 秒的水下短片：一头座头鲸妈妈从镜头上方游过，镜头贴近到能看见它眼里映出的海面，拉远后身边多了一头幼鲸。除了立体声配乐，鲸鱼、海水、阳光和粒子全部由代码生成，着色器负责身体剖面、眼睛里的注视与角膜反光、皮肤纹理、体积光和焦散，以及镜头模糊和调色。七组镜头运动配合幼鲸不同的划水节奏，可以直接在浏览器里播放、暂停和拖动时间线。用实时着色器做出电影感的水下光影，对三维氛围和动效设计很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/gokayfem/first-song" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/gokayfem/first-song</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://gokayfem.github.io/first-song/" target="_blank" rel="noopener noreferrer"><span class="src-label">gokayfem.github.io</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Claude 可以根据描述生成手机主屏小组件</h3>
+        <p>Claude 官方账号北京时间 12 月 15 日凌晨发帖，宣布可以用 Claude 制作自己的主屏小组件：描述想看到的内容，比如下次会议的笔记或匹克球记分板，Claude 就会生成；小组件可以连接应用并保持更新。同一串帖子说明，Android 上还能在小组件里滚动和输入，例如翻看接下来的会议，或输入购物清单并按货架区域排序。目前在 iOS 和 Android 上以测试版提供，面向 Pro、Max 和 Ultra 套餐，要求 iOS 26.4 或更高、Android 12 或更高。用一句话定义一个常驻的小界面，是生成式 UI 落到日常屏幕上的新尝试，值得设计师上手看看它的排版和信息层级。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/claudeai/status/2132534213522149429" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/claudeai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/claudeai/status/2132534216324006208" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/claudeai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/claudeai/status/2132534218920202273" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/claudeai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>字节发布 Seed3D 3.0：最高 4K 几何、8K 纹理，可按部件精修</h3>
+        <p>字节跳动 Seed 团队 12 月 14 日发布新一代 3D 生成大模型 Seed3D 3.0，IT之家当晚报道。几何最高支持 4K 级分辨率，提供 Low 到 Ultra 五档精度，生成耗时从十秒级到数分钟；纹理提供 4K、8K 两档，并输出包含基础色、金属度和粗糙度的 PBR 材质。几何和纹理都可以输入 1 到 6 张多视角参考图，用侧面、背面约束结构和各面的配色、图案与文字；部件方面优化了复杂物体的拆分和遮挡补全，还能对选定部件单独精修。目前已在即梦上线，后续会在火山引擎提供 API。对需要快速出可编辑 3D 资产的设计流程，精度分档和局部精修比单纯提高分辨率更实用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control" target="_blank" rel="noopener noreferrer"><span class="src-label">seed.bytedance.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.ithome.com/1/041/766.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>OpenAI 发布 Skydive：用语音或文字实时操控电脑，Codex 也能用</h3>
+        <p>OpenAI 北京时间 12 月 15 日凌晨发布 Skydive，称它是在 ChatGPT 里使用电脑的新方式：用说话或打字告诉它要做什么，然后看着它执行，当天开始在 ChatGPT 桌面端推出。OpenAI Devs 随后说明，Skydive 可以在 ChatGPT 和 Codex 中实时控制电脑，过程中随时可以用语音或文字介入，改变下一步动作，例如翻查云控制台、测试本地构建、熟悉陌生工具。对习惯在 Codex 里做实现的人，这意味着可以用口述随时纠正正在操作界面的代理。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/OpenAI/status/2132557293476823050" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/OpenAIDevs/status/2132559140262416852" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAIDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>开源技能 3D Icons：让 Claude Code、Codex 用 Three.js 做可编辑的 3D 图标</h3>
+        <p>开发者 @jaksen 北京时间 12 月 15 日早上发帖，说有人问怎么做 Airbnb 风格的 3D 图标，于是做了一个技能并开源，支持 Claude Code、Codex 和 Cursor。仓库说明，新做的每个 3D 图标都是可编辑的 Three.js 场景，由一份共享的 icons.json 统一相机、灯光、配色和输出尺寸；本地渲染器在 Chromium 里离线导出透明底图片，并生成画廊，方便把图标和文字放在实际使用的尺寸下检查。附带的示例是一组柔和的黏土质感小物件，包括木屋、热气球、指南针、水壶和扶手椅。技能会先查看已有图标和显示尺寸再动手，也能检查深色模式下的白边，适合把一套 3D 图标的风格固定下来复用。仓库刚建立，目前关注的人还很少。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/Jaksenc/3d-icons" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/Jaksenc/3d-icons</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/jaksen/status/2132610151706141062" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/jaksen</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>2026 华舆奖揭晓：座舱竞争从堆配置转向体验，“少低头”成为屏幕布局重点</h3>
+        <p>观察者网 12 月 14 日报道，由 J.D. Power 联合同济大学人车关系实验室、蜂火智能实验室举办的 2026 华舆奖公布结果，从 50 款参评车型中评出 10 款获奖车型和 1 家供应链企业，并首次设立 AI 融合座舱、智能交互等六大单项体验奖。报道援引数据称，空间与氛围、智能交互的满意度每提升 1 分，智能座舱净推荐值分别约提升 11 分和 10 分；实测中，读取相同行车信息时，远端屏和全景抬头显示（PHUD）方案带来的视线偏移时间比普通中控屏低约 30%。对座舱设计来说，这提醒屏幕位置和信息层级要服务于视线，而不只是尺寸和数量。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.guancha.cn/qiche/2026_12_14_912053.shtml" target="_blank" rel="noopener noreferrer"><span class="src-label">guancha.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>奔驰专利：用裸眼 3D 屏延续木纹、皮革或金属质感，让屏幕融入仪表台</h3>
+        <p>法国科技媒体 Les Numériques 北京时间 12 月 14 日晚报道奔驰的一项德国专利申请：用多视角裸眼 3D 显示屏，按周围饰面的曲率、纹理、颜色和光泽，在屏幕上延续木纹、皮革或拉丝铝的外观，让屏幕在不用时看起来像饰板的一部分。车内摄像头跟踪乘员的头部和视线来调整透视，还能给主驾和副驾显示不同画面；环境光传感器读取亮度、色温和光线方向，实时调整阴影和反光。启用后，导航和空调控制可以呈现为悬浮的立体元素，或模拟表面被手指按下的形变。报道称目前没有公布量产计划。这是“屏幕隐藏进材质”思路的另一种做法，不靠机械收纳，而靠渲染材质和视差。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.lesnumeriques.com/voiture/mercedes-le-constructeur-veut-rendre-invisibles-les-ecrans-de-ses-tableaux-de-bord-grace-a-la-3d-n269601.html" target="_blank" rel="noopener noreferrer"><span class="src-label">lesnumeriques.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Lumos AR：在 Quest 3 上用手把光从一盏灯“拿”到另一盏灯</h3>
+        <p>开源项目 Lumos AR（MIT 协议）于北京时间 12 月 14 日上午在 GitHub 建库，是一个 Meta Quest 3 透视模式应用：在每盏灯上放置标记，朝着灯伸出张开的手，手腕转动时粒子流向掌心，把光“收”成掌上的光球，再握拳瞄准另一盏灯、张开手把光送过去。副手掌心朝向自己会打开调色盘，转动手掌可以旋转色盘；双手把光球拉开到一定距离会让它爆开，把颜色应用到所有已放置的彩色灯，空掌则关闭它们。演示默认用三盏模拟灯离线运行，也提供接入智能家居灯光的接口，拉伸和爆开时配有随拉伸变化音高的声音。把光当作可以拿在手里传递的物体，并用声音回应手势，是光、手势和听觉结合的交互样本。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/ardov/lumos-ar" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/ardov/lumos-ar</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-14.html" rel="prev"><span class="pager-dir">前一期</span>12月14日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
