@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月17日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月17日：WHIK Studio：免费的节点式合成软件，能实时接入正在运行的 Blender，也支持 3D 高斯泼溅；Meta 发布 Muse Video 2 和 Muse Image 2：能把粗略的 3D 预演变成实拍质感的镜头；AIVA ME7 内饰公布：中控屏上方一块圆形小屏显示豆包形象，紫米双拼配贯穿式氛围灯">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月17日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月17日：WHIK Studio：免费的节点式合成软件，能实时接入正在运行的 Blender，也支持 3D 高斯泼溅；Meta 发布 Muse Video 2 和 Muse Image 2：能把粗略的 3D 预演变成实拍质感的镜头；AIVA ME7 内饰公布：中控屏上方一块圆形小屏显示豆包形象，紫米双拼配贯穿式氛围灯">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-17">2026年12月17日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期四</span>
+      <span class="sep" aria-hidden="true"></span><span>11 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>WHIK Studio：免费的节点式合成软件，能实时接入正在运行的 Blender，也支持 3D 高斯泼溅</h3>
+        <p>BlenderNation 北京时间 12 月 17 日零点介绍了首尔一人工作室 Whik Lab 做的免费节点式合成软件 WHIK Studio。它通过 BlenderLive 和 BlenderPasses 两个节点，把正在运行的 Blender 场景和渲染通道直接拉进合成节点图，每次修改都不用再导出、重新导入渲染结果，Maya 和 Unreal 也有同样的一对节点。软件内置 200 多个节点，支持加载高斯泼溅场景、在其中放置相机并与其他图层合成，还有 OCIO 和 ACES 色彩管理、跟踪、抠像等功能。目前只有 Windows 和 Linux 版本，还没有 macOS 版，从 12 月 12 日起需要注册免费账号。对在 Blender 里做场景、再到合成阶段调光调色的流程，这种实时联动值得留意。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/" target="_blank" rel="noopener noreferrer"><span class="src-label">blendernation.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>日式野兔神社：用模块化套件、飘落的树叶和雾片做出绘画感场景</h3>
+        <p>80 Level 北京时间 12 月 17 日凌晨刊出环境与道具艺术家 Lili Bruijn 的拆解。她以《Wayfinder》的绘画风格为参照，在 UE5 里做了一座日式野兔神社：建筑用模块化房屋套件搭建，高模在 ZBrush 中雕刻后烘焙法线，在 Substance 3D Painter 里上色时参考风格图，倾向用偏冷的阴影配偏暖的高光，并手动擦掉曲率生成器在所有边缘上留下的均匀高光。动态方面，草地用平移的纹理模拟风吹过的波纹，Niagara 做缓慢飘落、带明显横向漂移的落叶，建筑上的流苏用时间轴驱动摆动。光束用一张平移的直线纹理着色器做成，只用自发光和透明度；雾用着色器贴在平面上，可以调密度、噪点、颜色和移动方向，用来分开背景与中景、减少背景的视觉杂乱。整套场景在一台用了五年半的笔记本上完成，对风格化场景的氛围层次很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Marvelous Designer 2026.2：新增毛边、绳结、按扣等服装细节，可以在软件里摆姿势和驱动 MetaHuman</h3>
+        <p>CG Channel 北京时间 12 月 16 日下午报道 CLO Virtual Fashion 发布 Marvelous Designer 2026.2。新版加入一批服装细节工具：布料毛边、领带和鞋带的绳结、按扣和钩扣，以及半自动的拉链动画。动画方面新增了类似 Maya、Blender 的曲线编辑器，还有在人体模型的姿势之间自动插值并模拟服装变化的系统。对 Unreal 流程，新增的 MetaHuman DNA 控制绑定可以在软件里直接摆动导入的 MetaHuman 的面部和身体，也能把 FBX 动画应用到 MetaHuman 上；渲染方面新增用于剖面效果图的 Cross Section View。做角色服装、需要和 MetaHuman 流程衔接的人可以关注。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>BlendAnything：在 Blender 的 NLA 编辑器里，让骨架结构完全不同的角色互相混合和重定向动作</h3>
+        <p>80 Level 北京时间 12 月 17 日凌晨刊出意大利特伦托大学多媒体实验室的介绍。传统动作混合要求两个角色骨架相同或相近，才能逐关节对应插值；BlendAnything 用扩散模型把动作和骨架结构分开表示，从而在人、四足动物、鸟类乃至风格化骨架之间混合和重定向动作。研究团队把它做成 Blender 插件，可以直接在非线性动画（NLA）编辑器里操作，项目曾以海报形式在 SIGGRAPH 2026 展示，代码已在 GitHub 开源。需要在造型差异很大的角色之间复用动作库时，这个思路值得了解。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/mmlab-cv/BlendAnything" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/mmlab-cv/BlendAnything</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Meta 发布 Muse Video 2 和 Muse Image 2：能把粗略的 3D 预演变成实拍质感的镜头</h3>
+        <p>Meta AI 北京时间 12 月 17 日早上 6 点在 X 发布 Muse Video 2 和 Muse Image 2。官方博客介绍，Muse Video 2 支持多镜头生成、最长 30 秒的片段、带同步原生音频的视频续写，以及用自然语言做视频到视频的编辑；其中一个演示是输入只有走位的粗略 3D 预演，木质人偶和黏土质感的悬崖、海面都是占位，模型保留原来的路径、动作节奏、构图和镜头运动，输出一段日落时分真实海岸跳水的连续镜头。Muse Image 2 主打照片级细节、清晰文字和多种风格。两个模型已通过 API 开放，并可通过技能说明交给编码代理调用，对用 3D 预演推进镜头设计的人有直接参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/AIatMeta/status/2133323393197887676" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/AIatMeta</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://research.meta.ai/blog/muse-video2-and-image2" target="_blank" rel="noopener noreferrer"><span class="src-label">research.meta.ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>BLENDER-ANYTHING：用手机拍一段视频，让 Claude 在 Blender 里按真实尺寸重建这个地方</h3>
+        <p>TiElixir 北京时间 12 月 16 日晚上在 GitHub 发布 Claude Code 插件 BLENDER-ANYTHING，当晚 9 点左右在 X 介绍：他用手机拍了 33 秒自己的房间，让 Claude 在 Blender 里重建，结果按真实尺寸还原，并生成了一条沿拍摄路线移动的相机。仓库说明写到，它会解算相机位置、按地砖等已知尺寸换算成米，拟合手机的曝光变化和镜头光晕并对照视频校正颜色，还会列出每个物体是测量、估算还是猜测的，有误差时标出厘米数；扫地机器人 App 里的户型图或手机激光雷达扫描可以作为辅助校验。生成的是可以选中、编辑、重新打光的普通几何体。目前只在 Claude Code 中测试过，其他能读取 SKILL.md 的代理也可以直接使用该技能目录。对需要快速把真实空间变成可编辑 3D 场景的人很实用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/TiElixir/blender-anything</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/TiElixir/status/2133186611454378370" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/TiElixir</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Cinetic v3：让 Claude Code、Codex 从一份创意简报做出动效影片，并交付可编辑工程</h3>
+        <p>开源技能 Cinetic 于 12 月 16 日发布 v3，GitHub 发布页显示时间为 15:27，按 UTC 算是北京时间 23:27。v3 把 Studio 技能做成一个独立文件夹，从一份创意简报开始，帮助代理规划镜头顺序、让画面动起来、按音乐对节奏并检查导出结果，最后同时给出成片和可编辑工程；也可以参考一段本地视频来研究节奏。发布说明提到新增八种合成工具，例如用真实轮廓驱动转场，演示里在代码中改一个词，就能把墨色从钴蓝换成珊瑚红。支持通过 npx 安装技能，也提供 Codex 或 Claude Code 插件。想用编码代理做产品发布片和动效短片的人可以试试。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/Leonxlnx/cinetic/releases" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/Leonxlnx/cinetic</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>AIVA ME7 内饰公布：中控屏上方一块圆形小屏显示豆包形象，紫米双拼配贯穿式氛围灯</h3>
+        <p>IT之家北京时间 12 月 16 日下午报道，火山引擎 FORCE 原动力大会当天公布赛豆科技 AIVA ME7 的内饰，并首发豆包座舱助手双擎版。从报道配图看，中控屏上方有一块圆形小屏幕，用来显示豆包的人物形象，包括对话、睡眠等状态；座舱还配有天际屏、悬浮中控屏、吸顶屏和前排双零重力座椅。新浪科技描述内饰为紫色与米白色双拼，配贯穿式多色氛围灯、金属质感装饰件和带精致缝线的座椅，整体偏温馨的居家风格。什么值得买转述 AIVA 方面的说法，座舱设计“以豆包为原点，由内向外展开”，灯光、座椅和屏幕都可以被豆包调用。给 AI 助手一个专属的实体显示位置，是语音助手在座舱里获得形象和状态表达的一种做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.ithome.com/1/042/703.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.sina.cn/news/detail/5376761770803491.html" target="_blank" rel="noopener noreferrer"><span class="src-label">sina.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>菲亚特 Multiplay 概念车：屏幕藏在与车身同色的薄膜后面，关机后不会留下一块黑色镜面</h3>
+        <p>Car Design News 12 月 16 日刊出对菲亚特前瞻设计经理 Max Kraus 的采访，介绍巴黎车展上的 Multiplay 概念车。谈及屏幕，Kraus 说如今汽车行业到处是屏幕，这台车希望尽量把技术藏起来，只在需要时用来帮助人们理解车辆功能；显示屏位于一层薄膜后面，薄膜颜色与车身外观相同，关机后不会只剩一块黑色方块。内饰采用西瓜配色，Kraus 解释西瓜清新、有夏日感，而且是大家切开分着吃的食物，和这台为多人设计的车一致；座椅采用单一材料，便于回收。车尾模块可以纵向滑动，在封闭的家用车和皮卡之间变换。用同色薄膜让屏幕融入内饰，是“屏幕不用时消失”思路的一个具体做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cardesignnews.com/cars/first-sight-fiat-multiplay-concept/2784278" target="_blank" rel="noopener noreferrer"><span class="src-label">cardesignnews.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Polestar Formula 2030 概念车：重新平衡数字与实体，实体按键的位置和功能可以更换</h3>
+        <p>Polestar 发布了 Formula 2030 概念车，多家媒体 12 月 16 日报道。官方页面介绍，驾驶导向的座舱里，方向盘、屏幕和中控台的位置都以减少干扰为目标；更大的弧形驾驶屏配合多功能方向盘，界面用精确的图形和分段渐隐提升可读性。实体按键提供不依赖视线的反馈，位置和功能都可以更换，组成驾驶者理想的布局；驾驶屏上的信息卡片可以替换，并能在 Calm、Map 和以车辆为中心三种模式间快速切换。线控转向通过触觉反馈传递路感和方向盘阻力。内外饰统一采用同色系搭配，座椅背板是欧洲亚麻与生物基材料做成的格纹编织。内饰负责人 Juan Pablo Bernal 表示，作为性能品牌，他们重新聚焦驾驶者，因此重新平衡数字与实体。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.polestar.com/global/concept-cars/formula-2030/" target="_blank" rel="noopener noreferrer"><span class="src-label">polestar.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>欧摩威 CES 2027 座舱概念：带 MicroLED 的实体指针叠在数字圆形表盘前，配触感中控屏和电子纸仪表台</h3>
+        <p>Automotive Design &amp; Testing 北京时间 12 月 16 日晚上报道，供应商欧摩威（Aumovio）将在 CES 2027 展示名为“Analog meets Digital”的座舱概念。核心是一块混合仪表：镀金属的实体指针位于数字圆形显示屏前方，指针内集成 MicroLED，颜色和灯光效果可以随背后的内容变化，用来提示换挡、区分驾驶模式或给出情境提示，让指针运动、颜色和动画配合起来；这款仪表获得了 2027 年德国设计奖“Excellent Product Design”奖项。概念还包括带纹理触感控件和触觉旋钮的 OLED 中控屏，以及可定制、低功耗的电子纸仪表台。把实体指针和数字画面叠在一起，是实体操作回归数字座舱的一种视觉方案。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.adt.media/vehicle-connectivity/aumovio-brings-physical-controls-back-to-the-digital-cockpit/2783883" target="_blank" rel="noopener noreferrer"><span class="src-label">adt.media</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-16.html" rel="prev"><span class="pager-dir">前一期</span>12月16日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
