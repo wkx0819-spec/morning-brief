@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月18日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月18日：Yota Tasaki 的《最终幻想 6》同人动画：用烟雾、窗灯和绘画滤镜，在 Blender 里做出像手绘的画面；Claude Code 官方深度文章：最佳实践从写提示词转向配置环境；阿尔法·罗密欧 Cuorerosso 概念车：双筒仪表可以合并成一整块，中控屏关闭后几乎融入内饰">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月18日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月18日：Yota Tasaki 的《最终幻想 6》同人动画：用烟雾、窗灯和绘画滤镜，在 Blender 里做出像手绘的画面；Claude Code 官方深度文章：最佳实践从写提示词转向配置环境；阿尔法·罗密欧 Cuorerosso 概念车：双筒仪表可以合并成一整块，中控屏关闭后几乎融入内饰">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-18">2026年12月18日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期五</span>
+      <span class="sep" aria-hidden="true"></span><span>11 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Yota Tasaki 的《最终幻想 6》同人动画：用烟雾、窗灯和绘画滤镜，在 Blender 里做出像手绘的画面</h3>
+        <p>80 Level 北京时间 12 月 17 日晚上刊出 3D 艺术家 Yota Tasaki 的作品拆解。作品参考《最终幻想 6》封面，表现蒂娜驾驶魔导装甲驶入城市。画面有明显的笔触、朦胧晕染的色彩和风格化纹理，看起来像在 2D 绘画软件里手绘完成。为了做出阴郁的城市氛围，他先定下底色，让紫色和粉色点缀分布在整个场景里，再用多层烟雾和薄雾强化工业感；大面积的重阴影让画面更昏暗，烟雾之间透出的窗户小灯和背景里的体积光束则照亮整个镜头。为了营造超现实感，他用天空背景在建筑下方和后方补上更多云层，最后加一层绘画滤镜，把各个元素统一成绘画质感。素材用 Tripo AI 生成，贴图和动画在 Blender 中完成。用分层烟雾、窗户小灯和统一滤镜把 3D 场景做成手绘感，对风格化视觉和氛围设定很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Maxime Gerardin 的《指环王》风格环境：不用流体模拟，用叠加的动态噪点做出水面</h3>
+        <p>80 Level 北京时间 12 月 18 日凌晨刊出环境艺术家 Maxime Gerardin 在 Blender 中制作的《指环王》风格场景。这是他的原创概念，融合了电影里的元素，也参考了住处附近的两处法国自然景观：凡尔登峡谷和卡西斯海湾。整个项目约五天完成，包括渲染和整理拆解。其中效果很好的水面没有用任何模拟，而是把几层动态噪点纹理叠在一起，再用冰岛河流的卫星图像作为噪点层的遮罩。后期在 DaVinci Resolve 中完成，处理很少，主要靠胶片模拟和少量调色得到最终效果。作者表示之后几天会发布更详细的拆解。用噪点和卫星图遮罩代替水面模拟，是在自然场景里兼顾效率和真实感的一种轻量做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>用 Godot 做游戏商店封面：先在 Krita 手绘，再放进 3D 场景里排版</h3>
+        <p>80 Level 北京时间 12 月 18 日凌晨介绍独立开发者 SuperYellows 为物理建造类 Roguelike 游戏 Ballisticards 制作商店封面的方法。开发者先在 Krita 里手绘各个元素，再把它们放进 Godot 的 3D 场景中组合。他承认流程有点过度设计，但效果很好：带多个锚点的轨迹线可以整体联动，反复调整也方便；真实的 3D 空间让移动物体时透视始终准确；不同尺寸的封面用继承场景管理，改一处就能同步所有尺寸；场景文件是文本，便于版本对比和合并；还能借助相机补间和 Movie Maker 模式做动态封面，并一键批量导出所有尺寸。用 3D 场景管理 2D 平面设计稿的多尺寸适配，对需要同时输出多种比例宣传图和界面稿的设计工作也有启发。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/godot-game-developer-creates-steam-capsule-art-using-3d/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>O_Viewport：给 3ds Max 视口加上实时 GPU 光线追踪，用来检查模型和曲面连续性</h3>
+        <p>CGPress 北京时间 12 月 18 日凌晨报道，开发者 Omar Leyva 推出 3ds Max 的 GPU 实时视口渲染插件 O_Viewport，可以在视口中呈现真实的光照、阴影、反射和折射。它最初是为了做出效果更好的动态分镜，也可以用在建模过程中，在进入最终渲染前检查几何体、评估曲面连续性、找出瑕疵。插件内置五个棚拍 HDRI，也支持自定义 HDRI，并提供可自定义的背景和阴影捕捉，以及自定义 Logo、帧计数器和相机信息叠加。支持 Windows 11 上的 Max 2026 到 2027，需要 8 到 12 GB 显存的独立显卡。它像渲染引擎一样使用自己的材质，因此不支持 V-Ray 或 Corona 的材质。售价 30 美元。在视口里直接看到光线追踪的反射和高光，对评估曲面质量很实用，不过目前只支持 3ds Max。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://cgpress.org/archives/o_viewport-brings-gpu-real-time-ray-tracing-to-maxs-viewport.html" target="_blank" rel="noopener noreferrer"><span class="src-label">cgpress.org</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Claude Code 官方深度文章：最佳实践从写提示词转向配置环境</h3>
+        <p>Claude Devs 北京时间 12 月 18 日早上 5 点半左右在 X 发文，推荐官方深度文章《Rethinking Claude Code best practices》，称随着模型变强、会话变得更长，和 Claude Code 协作的方式也在变化，文章讲解如何配置代码仓库，才能放心交付回来的工作。文章认为，过去的最佳实践主要围绕提示词和补充上下文；现在模型能连续运行数小时，重点变成让长时间会话安全运行，并得到能通过自己检查的高质量代码。文章按引导、审批、检查和编排四部分展开，建议用 /doctor 检查 CLAUDE.md 和技能里已经过时的指令，例如全大写的强调和禁令，它们可能让新模型在不需要的地方过度套用规则；能交给格式化工具或钩子检查的事项，不必再写进说明文件。文中也提供可以直接复制的示例提示词。目前这条帖子有 9000 多次收藏。经常让 Claude 长时间跑任务的人，可以借此检查自己的 CLAUDE.md 是否还留着旧习惯。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/ClaudeDevs/status/2133677663692947473" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ClaudeDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" target="_blank" rel="noopener noreferrer"><span class="src-label">claude.dev</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Claude Code 桌面版：任务进行中也能回复你的消息</h3>
+        <p>Claude Devs 北京时间 12 月 18 日凌晨 4 点左右在 X 宣布，Claude Code 桌面版现在可以在任务仍在进行时回复消息：询问进度或补充一个要求时，Claude 会很快回复，同时不打断正在执行的任务。该功能正在陆续推送，需要更新应用。帖子目前有 8000 多个赞。同一账号北京时间凌晨 3 点左右还分享了 Claude Code 团队如何使用 Artifacts 的文章：团队用它验证假设、敲定设计决策、跟踪实时指标，并维护一个自动更新的评审队列，也说明了哪些产物值得长期保留。长时间交给代理执行任务时，中途询问进度或追加要求不必再打断任务，这对原型验证这类反复迭代的工作很实用。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/ClaudeDevs/status/2133656801111679125" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ClaudeDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/ClaudeDevs/status/2133640119160598638" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ClaudeDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts" target="_blank" rel="noopener noreferrer"><span class="src-label">claude.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>anime-character-studio：让 Codex 按原画在 Blender 里做出可编辑的动漫角色</h3>
+        <p>GitHub 仓库 anime-character-studio 创建于北京时间 12 月 17 日上午 11 点左右，是一个面向 Codex 的技能，目标是让画里的角色在 Blender 里动起来，目前约 85 个星标。用法是在装有 Blender 的电脑上让 Codex 安装技能，再附上一张角色图。说明建议先让 Codex 给出正脸、两侧斜脸和侧脸，再给一段连续转面，确认后再做身体、服装和绑定。只有图片时，Codex 会先说明哪些细节有依据、哪些需要推测，再等用户选择：提供已有的头部转面视频、用即梦等工具生成一段 8 到 10 秒的转面视频，或只用原图建模。作者还分享了一个检查技巧：先用 30° 和 60° 调整脸型，把中间的 45° 留到最后，再看远侧眼睛露出多少、脸颊从哪里开始向下巴收。把多角度检查和推测标记写进流程，有助于控制 AI 建模角色的还原度。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/ycwdjb599-hub/anime-character-studio" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/ycwdjb599-hub/anime-character-studio</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Bakery Tour：一个 HTML 文件做的巴黎面包店 3D 漫游，附上让编码代理复刻的完整提示词</h3>
+        <p>GitHub 仓库 Motionsites-AI/bakery-tour 创建于北京时间 12 月 17 日中午 12 点半左右，目前约 39 个星标。它是一次可交互的 3D 漫游，场景是虚构的巴黎面包店 Maison Levain：先以拿掉屋顶的写实娃娃屋形式展示，配有灯光、烤箱、路灯、新鲜面包和前门五个实时开关；点击某个房间后屋顶盖回，镜头俯冲到街上，再以视线高度带你走进店里。之后可以用 W、S 或滚轮在五个停留点之间走动，拖动或用 A、D 环顾四周，在小地图上查看位置，或升起视角看俯视平面图，还可以点击真实商品上的圆点，把可颂装进盒子。整个站点是一个内嵌 CSS 和 JavaScript 的 HTML 文件，使用 WebGL，没有框架和构建步骤。仓库同时公开了生成它的提示词，写明了每个尺寸、颜色、时间和素材；在 Claude Code、Codex 或 Cursor 中让代理读取这份提示词，换成自己的店铺、房间和照片，就能做同样的漫游。代码和图片都以 MIT 协议开放。从俯视娃娃屋切到第一人称走进空间的镜头过渡，以及把交互细节全部写进提示词的做法，对用编码代理做 3D 网页原型很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/Motionsites-AI/bakery-tour" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/Motionsites-AI/bakery-tour</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://motionsites.ai/design/bakery-tour" target="_blank" rel="noopener noreferrer"><span class="src-label">motionsites.ai</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>阿尔法·罗密欧 Cuorerosso 概念车：双筒仪表可以合并成一整块，中控屏关闭后几乎融入内饰</h3>
+        <p>西班牙媒体 ABC 北京时间 12 月 17 日晚上刊出对阿尔法·罗密欧设计总监 Alejandro Mesonero-Romanos 的采访，Motor16 北京时间 12 月 18 日凌晨也做了报道。他表示，如今开发驾驶者与车辆之间界面的能力几乎没有上限，但进步在于有常识、协调地使用技术，而不是因为做得到就把车里塞满屏幕。这一理念落实为两项已获专利的方案：一是阿尔法·罗密欧传统的双筒望远镜式双圆仪表，两块屏幕在不需要那么多信息时可以变成一整块连续的表面，帮助驾驶者专注驾驶；二是中控屏不再立在仪表台上，而是集成进中央控制台，既能触控也能用实体控件操作，关闭后经过特殊的图形处理几乎在视觉上消失，成为内饰中的一件装饰。设计过程从一座雕塑开始，团队被要求想象一个没有车轮、玻璃和车灯的纯粹形体，只通过比例和体量传达运动感、优雅和活力，从而专注于光线与车身表面的关系。让显示内容随需要增减、让屏幕在不用时融入内饰，是减少座舱信息干扰的两种具体做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.abc.es/motor/reportajes/alejandro-mesoneroromanos-director-diseno-alfa-romeo-trata-20261208100000-nt.html" target="_blank" rel="noopener noreferrer"><span class="src-label">abc.es</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.motor16.com/las-ultimas-noticias/pantallas-coche-tecnologia-alfa-romeo/" target="_blank" rel="noopener noreferrer"><span class="src-label">motor16.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>欧摩威双视角显示屏：同一块中控 OLED 按观看角度分别给驾驶者和副驾显示不同内容</h3>
+        <p>供应商欧摩威（AUMOVIO）12 月 17 日发布新闻稿，介绍将在 2027 年 1 月 CES 上展示的双视角显示屏。位于座舱中央的一块 OLED 屏，会根据观看角度同时显示不同内容：例如驾驶者查看导航路线，副驾乘客观看影片，两人可以同时触控这块屏幕，互不影响。实现方式是在显示面板前放置一层超薄的阴影掩模，控制光线的传播方向；触控输入则通过检测手指触点在电频率上的细微差异，判断操作来自驾驶者还是副驾。系统还配有定向扬声器，把对应画面的声音分别送向驾驶席和副驾席，例如一边是导航提示、一边是电影声音，以减少声音重叠和驾驶者分心。同一块屏按座位分配画面和声音，是在不增加屏幕数量的情况下满足不同乘员需求的思路。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.aumovio.com/en/company/press/press-releases/20261217-dualviewdisplay.html" target="_blank" rel="noopener noreferrer"><span class="src-label">aumovio.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>奥迪专利：用头枕传感器读取脑电波，判断乘员状态后调整灯光、座椅按摩和音响</h3>
+        <p>IT之家北京时间 12 月 17 日上午报道，据外媒 Carscoops 消息，奥迪 12 月 3 日公布了一份专利申请，提出用汽车头枕上的传感器监测乘员的脑电波，根据精神状态调整车内设置。头枕传感器采集脑电信号生成脑电图，车内摄像头负责识别乘员行为，系统结合两者判断乘员是否困倦、紧张、放松或注意力集中，但无法读取具体想法。例如乘员看书时出现睡意，车辆可以调亮灯光帮助集中注意力，也可以调暗灯光方便休息；除灯光外，还可以调节座椅按摩、座椅加热和音响设置。奥迪重点介绍了这项技术在自动驾驶汽车上的应用，主要服务乘客；其中一种方案是车辆先提出调整建议，经乘员确认后才更改设置。根据乘员状态联动灯光、触感和声音，是多感官座舱体验的一个方向，先建议再确认的交互方式也值得留意。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.ithome.com/1/043/320.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-17.html" rel="prev"><span class="pager-dir">前一期</span>12月17日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
