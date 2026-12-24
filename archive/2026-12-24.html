@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月24日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月24日：Sparseal 的 Uniform 2.0 全面免费：iPad 和 iPhone 上建模、雕刻、贴图与渲染一体；Claude Code 负责人 Boris Cherny 分享 12 条最新用法：多数工作放进 Projects，让 Claude 自己验证结果；firefly 萤火虫 OTA 上线 Party Mode：用 G 值氛围环呈现加速、制动和转向，车灯与声浪同步">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月24日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月24日：Sparseal 的 Uniform 2.0 全面免费：iPad 和 iPhone 上建模、雕刻、贴图与渲染一体；Claude Code 负责人 Boris Cherny 分享 12 条最新用法：多数工作放进 Projects，让 Claude 自己验证结果；firefly 萤火虫 OTA 上线 Party Mode：用 G 值氛围环呈现加速、制动和转向，车灯与声浪同步">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-24">2026年12月24日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期四</span>
+      <span class="sep" aria-hidden="true"></span><span>12 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Sparseal 的 Uniform 2.0 全面免费：iPad 和 iPhone 上建模、雕刻、贴图与渲染一体</h3>
+        <p>80 Level 12 月 23 日报道，Sparseal 发布 iPad 三维应用 Uniform 2.0 并改为完全免费，保存和导出也不收费，同时登陆 iPhone。新版重做了界面，加入基于选择的建模、SDF、可分层的顶点与贴图绘制、贝塞尔 2D 路径和简单动画工具，离线可用且不需要账号，适合想在 iPad 上随手推敲造型和材质的设计师。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/sparseal-makes-its-3d-modeling-texturing-app-uniform-free" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>LichtFeld Studio 0.5.5：丢进一段视频就能跟踪相机并训练高斯泼溅，还支持激光雷达和 4D 泼溅</h3>
+        <p>开源高斯泼溅工具 LichtFeld Studio 于 12 月 23 日发布 0.5.5，新增的 Capture 工作区用内置 GPU SLAM 处理普通视频、Insta360 与 DJI 双鱼眼和 360 视频以及激光雷达扫描，跟踪结果直接进入训练。它还能直接渲染鱼眼和畸变镜头、把天空学成天空球，同步拍摄的素材可训练成会动的 4D 泼溅，视口还新增景深、薄雾和飘动的雾，让从实拍素材到可漫游场景的流程短了很多。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/MrNeRF/LichtFeld-Studio</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Nibir Khan 的《云海浮村》：在 Unreal 里用独立贴图还原中国山间渔村，水面带动态波纹、焦散和泡沫</h3>
+        <p>80 Level 12 月 23 日刊出环境与道具艺术家 Nibir Khan 的制作拆解，作品以 Artur Zima 的概念图《Lake Village》为基础，参考《夺宝奇兵：古老之圈》和《刺客信条：影》的制作思路。他解释了为什么不用 trim sheet 而改用独立贴图，并制作了带动态波纹、焦散和泡沫的水面着色器，山间水乡的氛围和材质表现对做写实场景与概念外景都有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/how-to-build-hidden-chinese-fishing-village-in-unreal-engine-with-unique-texture-workflow" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Jikang Liu 的《Skin Deep》测试镜头：时尚娃娃般的修长比例，配写实灯光渲染</h3>
+        <p>80 Level 12 月 23 日介绍三维艺术家 Jikang Liu 正在制作的 Blender 动画短片《Skin Deep》，它由一组 3D 时装大片组成，角色采用接近 Bratz 娃娃或漫画家矢泽爱笔下人物的修长比例，但保留写实的灯光和渲染。测试镜头是一位剃了鬓角的吸烟年轻女性，角色在 ZBrush 雕刻后借用 MetaHuman 绑定，服装用 Marvelous Designer 模拟，头发在 Houdini 中梳理，这种风格化比例搭配写实光影的做法很适合研究角色造型与时装感画面。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/this-blender-animated-smoking-girl-looks-like-real-life-bratz-doll" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Claude Code 负责人 Boris Cherny 分享 12 条最新用法：多数工作放进 Projects，让 Claude 自己验证结果</h3>
+        <p>Boris Cherny 在 X 上发长帖介绍他现在如何使用 Claude Code，约 3.1 万赞。他表示约 95% 的工作在 Projects 中完成，任务默认在云端运行，并全面使用 auto mode；他强调要给 Claude 端到端检查成果的方法，比如写一个 verify 技能，还建议把产品原则、设计原则写进仓库的 docs/DESIGN.md 等文档，并尝试向 Opus 5.6 提出更大的任务，对每天用 Claude 做信息处理和原型实现的可心是一份来自产品负责人的一手经验。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/bcherny</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.ithome.com/1/046/621.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Claude Code 的 Projects 之间可以互相发消息了</h3>
+        <p>Claude 开发者账号 12 月 23 日宣布，Claude Code Projects 可以互相发送消息：每个项目有独立上下文，需要另一个项目里的信息时，直接让 Claude 去问那个项目，再把答案带回当前对话，该功能面向 Pro、Max 和 Ultra 用户。把不同设计方向或原型拆到不同项目里并行推进时，可以少做手动搬运上下文的工作。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/ClaudeDevs/status/2135828462955081861" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/ClaudeDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>OpenAI 发布《Animating worlds》：展示艺术家如何用 GPT-Ada 制作完全可编辑的 3D 动画</h3>
+        <p>OpenAI 12 月 23 日发布文章《Animating worlds》，GPT-Ada 通过写代码和使用专业 3D 工具搭建角色、环境和镜头运动，每个元素都能单独编辑，艺术家可以反复对话调整光照、天气、机位和角色外观。演示包括飘落的红围巾、冰层下的城市、露珠离开叶片等物理模拟，还能按动作匹配音效，同一个 3D 世界也可以改造成可玩的游戏，与前一天介绍的游戏案例相比，这次重点是让艺术家在动画制作中保留控制权。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://openai.com/index/animating-worlds/" target="_blank" rel="noopener noreferrer"><span class="src-label">openai.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/OpenAI/status/2135793003688288338" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAI</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>character-3d：让 AI 助手对照角色立绘，在 Blender 里做出可编辑的 3D 角色</h3>
+        <p>GitHub 仓库 CheshireMew/character-3d 12 月 23 日新建，是一个给 AI 助手用的建模技能：把角色立绘交给助手后，它会调用本机 Blender 建模并给出多角度渲染，还能把原画轮廓叠到渲染图上标出比例和形状的差异，只修改指定部位并给出前后对比。交付的是可以继续编辑的 .blend 工程和建模脚本，也能把立绘或三视图整理成按部件查阅的建模手册，适合用对话推进角色模型原型。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/CheshireMew/character-3d" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/CheshireMew/character-3d</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>firefly 萤火虫 OTA 上线 Party Mode：用 G 值氛围环呈现加速、制动和转向，车灯与声浪同步</h3>
+        <p>汽车之家 12 月 23 日报道，firefly 萤火虫推送紫苑 2.2.0 车机更新，Party Mode 用专属 G 值氛围环直观呈现加速、制动和转向时的力量变化，发车时有 3、2、1 倒计时，车灯、动态氛围环和运动声浪同步联动。更新还加入可自定义的数字车模、冥想模式和三种自然白噪音小憩场景，把声、光和驾驶动态做成可切换的座舱体验。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.autohome.com.cn/news/202612/1319171.html" target="_blank" rel="noopener noreferrer"><span class="src-label">autohome.com.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Syitren N200 复古蓝牙音箱：转动橙色旋钮，42 点阵屏用光点显示音量变化</h3>
+        <p>Yanko Design 12 月 23 日介绍 Syitren N200，奶油色机身配横向格栅和彩色按键，转动内凹的橙色旋钮调节音量时，正面由 42 个光点组成的点阵会以发光动画显示变化，也能显示模式和电量。前面板、格栅和图标卡片可更换搭配，实体旋钮配低分辨率光点反馈，是一种不看手机也能感知状态的软硬协同做法。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.yankodesign.com/2026/12/23/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/" target="_blank" rel="noopener noreferrer"><span class="src-label">yankodesign.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Tempus Terra 光环时钟：橡木表盘上用三圈光代替指针和数字</h3>
+        <p>Yanko Design 12 月 23 日介绍设计师 Ben Rousseau 的 Tempus Terra Edition 挂钟，内圈表示小时，中圈表示分钟，外圈随秒数逐渐填满再重新开始。橡木贴面搭配磨砂亚克力扩散层，让光线落在木纹上，时间变成缓慢累积的光，这种用光的多少和位置表达信息的方式可以对照座舱氛围灯的信息设计。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.yankodesign.com/2026/12/23/light-tells-time-without-hands-or-numbers-on-this-oak-faced-clock/" target="_blank" rel="noopener noreferrer"><span class="src-label">yankodesign.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>极氪 001 蝙蝠侠限量套装：黑黄撞色从外观延伸到内饰、迎宾灯和主题车机界面</h3>
+        <p>汽车之家 12 月 23 日报道极氪发布的 001 蝙蝠侠限量套装，内饰同样采用黑黄撞色，中控台、方向盘、座椅和门板都加入黄色装饰，座椅配撞色缝线和蝙蝠侠标识，并配有主题迎宾踏板和迎宾灯。联名还延伸到智能座舱，中控屏和仪表界面融入专属视觉元素，把 IP 主题贯穿到座舱配色、迎宾仪式和界面视觉。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.autohome.com.cn/news/202612/1319177.html" target="_blank" rel="noopener noreferrer"><span class="src-label">autohome.com.cn</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-23.html" rel="prev"><span class="pager-dir">前一期</span>12月23日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
