@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月25日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月25日：Decal Control：Blender 贴花像贴纸一样拖到曲面上，减少投影拉伸；ChatGPT 和 Codex 的声音生成升级：音效、环境声、配乐和语音可以叠在一起；比亚迪何志奇谈实体键新国标：好看是加分项，随手可触是底线">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月25日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月25日：Decal Control：Blender 贴花像贴纸一样拖到曲面上，减少投影拉伸；ChatGPT 和 Codex 的声音生成升级：音效、环境声、配乐和语音可以叠在一起；比亚迪何志奇谈实体键新国标：好看是加分项，随手可触是底线">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-25">2026年12月25日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期五</span>
+      <span class="sep" aria-hidden="true"></span><span>12 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Decal Control：Blender 贴花像贴纸一样拖到曲面上，减少投影拉伸</h3>
+        <p>80 Level 12 月 24 日介绍了 Jesse Miettinen 的 Blender 工具 Decal Control，它在着色器层面处理贴花，不需要 UV、投影几何体或修改器，图案会随鼠标自动贴合表面。它最适合瓶身、管道这类光滑曲面，支持 Blender 4.5 及以上，给产品模型加标识、图标和表面细节时会省不少事。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/handy-blender-tool-for-better-surface-decals/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Rumba 3.0：可以直接绑定角色，还能把动画实时传到 Unreal</h3>
+        <p>Mercenaries Engineering 发布与 Maya 流程兼容的角色动画软件 Rumba 3.0，新增节点式模块化绑定系统，并提供测试版 Unreal 实时连接。它的特点是直接拖动模型表面来摆姿势，而不是操作一堆控制器，非商业用途有免费授权，适合想轻松试角色动作的设计师。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>电影《功夫》特效拆解：巨型佛像、流沙和被打到变形的脸</h3>
+        <p>Wwwind Studio 公开了台湾武侠喜剧《功夫》的特效拆解，内容包括巨型佛像与周边园区的 CG 场景、破坏与能量特效，以及角色陷入沙漠的颗粒模拟。最有意思的是用组织模拟让面部在受击时夸张变形，把写实材质和喜剧节奏放在一起，很适合参考动态的力量感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/" target="_blank" rel="noopener noreferrer"><span class="src-label">cgchannel.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>《Eternal Strands》角色 Oria 幕后：羽毛怎样做出层次和流动感</h3>
+        <p>角色艺术家 Sandra Soh 分享了羽毛导师 Oria 的制作过程：先在 ZBrush 里排好主羽，再叠上蓬松的小羽毛，用变形器调整扇形比例和整体走向，不同层次的羽毛也分别绘制贴图。技术美术再用材质驱动羽毛摆动，速度和随机度都可调，对做有机形体和轻柔动态很有参考价值。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>ChatGPT 和 Codex 的声音生成升级：音效、环境声、配乐和语音可以叠在一起</h3>
+        <p>OpenAI 开发者账号宣布改进 ChatGPT 和 Codex 的声音生成，可以制作并叠加拟真音效、环境氛围、器乐和语音，输出高保真立体声，这条帖子已有约 1.7 万赞。用 Codex 做交互原型或 3D 场景时，可以顺手把提示音和环境声一起做出来，更早验证声画配合。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/OpenAIDevs/status/2135893530501685493" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/OpenAIDevs</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>NVIDIA 开源 Nano Code2Video 多智能体框架：从文字简报到 Blender 成片</h3>
+        <p>NVlabs 12 月 24 日在 nanolize 仓库加入 Nano Code2Video harness，让多个编程智能体分工搭建 Blender 场景、提出机位、互相评审并渲染，40 秒雨中拉力赛示例用了 515 个智能体，模型费用约 4519 美元，另计 GPU。完整框架需要 Linux 集群，个人更适合先试同仓库里的单智能体技能，它可以让 Claude Code 或 Codex 写代码搭 3D 场景、做镜头动画和同步声音。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/NVlabs/nanolize</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>腾讯混元开放 Hy4.1 flash 权重：重点提升前端、SVG 和 2D 动画生成</h3>
+        <p>腾讯混元 12 月 24 日发布 Hy4.1 flash 并开放权重，官方称它单次提示生成前端的效果更好，尤其是 SVG、2D 动画和用代码画图，同时加强了幻灯片、文档和电脑操作能力。它支持图文输入和最长 100 万 token 上下文，可以作为做界面动效草稿的另一个备选，实际审美表现还需要自己对比。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/TencentHunyuan/status/2135963306020180200" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/TencentHunyuan</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/Tencent-Hunyuan/Hy4.1-flash</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Open UI：2400 多个真实界面交互录屏，AI 也能照着学</h3>
+        <p>这个 12 月 21 日新建的 GitHub 项目已有 4000 多颗星，收集了 500 多款应用的点击、滑动、拖拽和转场录屏，并为部分案例配上 DESIGN.md 设计说明。可以让 Claude Code 或 Codex 先找相近案例，再分析触发方式、固定元素和动效收尾，比只说“做得高级一点”更容易得到想要的手感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/21ar/open-ui" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/21ar/open-ui</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>比亚迪何志奇谈实体键新国标：好看是加分项，随手可触是底线</h3>
+        <p>IT之家 12 月 24 日报道，比亚迪执行副总裁何志奇谈到新国标 GB 4094-2026 对实体操纵件的要求，认为把功能藏进屏幕菜单容易让驾驶者分心，而实体键靠固定位置和肌肉记忆就能操作。标准涉及挡位、雨刮、除霜除雾、危险警告灯和紧急呼叫等功能，做极简座舱时需要先给这些触点留好位置。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.ithome.com/1/047/192.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>微软与 TITAN Haptics 合作：让鼠标在对齐和吸附时给出触感</h3>
+        <p>双方将把 Windows 11 的触觉反馈带到更多鼠标等输入设备，在 PowerPoint 对齐物体、Affinity 吸附图形或 DaVinci Resolve 吸附片段时，手上会有细微反馈。报道还提到外壳、重量、内部声学和驱动电路都会影响手感，这套软硬件一起调的思路也适用于座舱旋钮和触控面板。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.twice.com/industry/ces/microsoft-titan-bring-haptics-to-more-pc-accessories" target="_blank" rel="noopener noreferrer"><span class="src-label">twice.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>SpeedUp：先定外观和操作方式，再让 AI 生成外壳与电路</h3>
+        <p>Yanko Design 介绍了 AI 硬件平台 SpeedUp，输入一句产品描述后，它会先给出产品方向，再生成 3D 外壳、原理图和电路板，外壳可导出 STEP 到 Rhino，电路可用 KiCad 打开。示例像素钟还能用一句话把五个按键改成旋钮，适合快速验证软硬结合的小产品，不过文章带有平台活动推广，成品可靠性仍需打样确认。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/" target="_blank" rel="noopener noreferrer"><span class="src-label">yankodesign.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Hexflake：能走进去的八米充气圣诞树，灯光与声音同步</h3>
+        <p>designboom 12 月 24 日介绍法国艺术家 Cyril Lancelin 在澳大利亚珀斯的装置 Hexflake，它用六边形充气模块堆成约八米高的塔形，表面线条在白天强调布料的曲面和褶皱。入夜后灯光在粉、红、紫、蓝、绿之间变化，观众可以穿过拱洞，体验同步的声光段落，柔软形体加程序化光色的做法可以给座舱迎宾和氛围灯带来灵感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/" target="_blank" rel="noopener noreferrer"><span class="src-label">designboom.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-24.html" rel="prev"><span class="pager-dir">前一期</span>12月24日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
