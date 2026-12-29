@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026年12月29日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2026年12月29日：Gossamer 0.2：在 Mac 上直接把照片或视频训练成高斯泼溅；Sand.ai 开放 MAGI-2 权重：480B 级、声音和画面一起生成的视频模型；雷克萨斯 2027 款 NX 加入车载香氛：三种香型与车内灯光、声音联动">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026年12月29日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2026年12月29日：Gossamer 0.2：在 Mac 上直接把照片或视频训练成高斯泼溅；Sand.ai 开放 MAGI-2 权重：480B 级、声音和画面一起生成的视频模型；雷克萨斯 2027 款 NX 加入车载香氛：三种香型与车内灯光、声音联动">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2026-12-29">2026年12月29日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期二</span>
+      <span class="sep" aria-hidden="true"></span><span>9 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Gossamer 0.2：在 Mac 上直接把照片或视频训练成高斯泼溅</h3>
+        <p>Fabric 12 月 28 日发布 Gossamer 0.2，这是用 Swift 和 Metal 写的原生 macOS 应用，放进 50 张以上照片或一段视频，点一下就能训练并导出标准 3DGS .ply。新版支持 360 度素材、200 度以上的鱼眼镜头和 EXR，还会自动学习每台相机的曝光、白平衡和暗角，不把它们带进模型。在 Mac 上就能把实物或空间扫成可展示的场景，不用另找 N 卡电脑，需要 Apple 芯片和 macOS 15。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/Fabric-Project/Gossamer/releases/tag/Releases/0.2" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/Fabric-Project/Gossamer</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://news.splatman.net/items/gossamer-0-1-apple-silicon-gaussian-splats/" target="_blank" rel="noopener noreferrer"><span class="src-label">news.splatman.net</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Captures Studio 2.0：让 Claude Code 通过 MCP 布置扫描出来的真实空间</h3>
+        <p>NHU AI 12 月 28 日推出 Captures Studio 2.0，用手机、相机或 360 相机扫描空间后，AI 智能体可以通过 MCP 在浏览器编辑器里加热点、灯光和标记，移动机位、排时间线并渲染视频，还能量尺寸判断东西放不放得下。它支持 Claude Code、Cursor 等客户端，用户可以随时暂停、撤销或接手，适合拿扫描场景快速做空间提案和展示动画。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://news.splatman.net/items/captures-studio-2-0-ai-agents-mcp/" target="_blank" rel="noopener noreferrer"><span class="src-label">news.splatman.net</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>腾讯 Hy World 3：文字或图片生成可漫游的 3DGS 世界，单个物体还能单独挪动</h3>
+        <p>SplatMan 12 月 28 日详细解读了腾讯混元 Hy World 3：它先生成 8K 全景，再重建成高斯泼溅场景和碰撞网格，并把椅子这类前景物体拆成可编辑网格，在 Blender 里移动、缩放或替换时，阴影会按估算的光照投到周围场景上。AI 生成的场景从只能看变成可以改布局，不过目前只有在线服务，权重和代码还没公开。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://news.splatman.net/items/tencent-hy-world-3-editable-3dgs-worlds/" target="_blank" rel="noopener noreferrer"><span class="src-label">news.splatman.net</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Sand.ai 开放 MAGI-2 权重：480B 级、声音和画面一起生成的视频模型</h3>
+        <p>Sand.ai 12 月 28 日在 X 宣布开源 MAGI-2 基础模型，约 4820 亿参数、每 token 激活约 270 亿，一次生成带声音的 540p 或 720p 视频，支持文生视频、图生视频和图片、视频、音频多参考输入；SGLang 同日跟进支持，称可在单张 H200 或 RTX PRO 6000 上推理。官方参考配置要 8 张大显存 GPU，许可证只允许非商业使用，个人更现实的用法是等第三方托管，或拿来研究镜头和音画同步。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/SandAI_HQ/status/2137579376325886436" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/SandAI_HQ</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/SandAI-org/MAGI-2" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/SandAI-org/MAGI-2</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/sgl_project/status/2137598003481649632" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/sgl_project</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Nobody：一个只用代码画出来的人，可以捏脸、泼水，还能从 8 岁拖到 90 岁</h3>
+        <p>这个开源项目北京时间 12 月 28 日凌晨上线，已近 600 颗星，整张脸没有图片、扫描或音频文件，只用 TypeScript、WebGPU 和 Web Audio 实时绘制，可以拉扯脸颊、泼水、吹风、下雪，拖一个滑块就能看同一张脸从童年到老年。脸部比例是从 AI 生成的肖像里测量后写成数字表的，这种“先测参考图、再程序化建模”的做法，很适合让 Codex 或 Claude 做高质量的网页 3D 原型。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/EddizEge/nobody" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/EddizEge/nobody</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>not-just-x：给 Claude Code 用的去“AI 味”写作技能，支持中文</h3>
+        <p>12 月 28 日新建、已有 600 多颗星的 not-just-x 是一个 Claude Code 插件，能找出让文字显得像机器写的习惯，解释原因并改写，同时保持事实不变，支持英文、印尼文和中文，覆盖正文、图注、产品页等。用 Claude 整理资料或写设计说明时，可以拿它最后过一遍，让文案读起来更像人写的。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/farrashaykar/not-just-x" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/farrashaykar/not-just-x</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>雷克萨斯 2027 款 NX 加入车载香氛：三种香型与车内灯光、声音联动</h3>
+        <p>彭博 12 月 27 日（美东时间）报道，雷克萨斯给 2027 款 NX 配了内置香氛装置，有柑橘、花香和麝香三种香型，日文版提到香味会和车内照明、声音配合，营造放松或提神的氛围。高端舒适配置正在往下普及，品牌开始用气味拉开档次，做座舱多感官场景时，可以把香、光、声当成一个整体模式来设计。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.bloomberg.com/news/articles/2026-12-27/lexus-offers-a-luxury-smell-to-help-justify-premium-pricing" target="_blank" rel="noopener noreferrer"><span class="src-label">bloomberg.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.bloomberg.com/jp/news/articles/2026-12-28/TQQ3QOKK3NYB00" target="_blank" rel="noopener noreferrer"><span class="src-label">bloomberg.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Pioneer 与 CarUX 将在 CES 2027 展出整舱概念：屏幕、声音、AI 和传感器打通</h3>
+        <p>Automotive World 12 月 28 日报道，Pioneer 和 CarUX 将首次联合参展，概念车在乘员开门前就识别身份并调好设置，展品包括 AR-HUD、内置在屏幕里的摄像头、会随驾驶者调整界面的入门级座舱控制器，以及每个座位独立的声音分区。供应商正从卖单个零件转向卖整套座舱体验，屏、声、算力一起设计，体验的一致性更容易做好。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.automotiveworld.com/news/pioneer-and-carux-to-debut-joint-cabin-concept-at-ces/" target="_blank" rel="noopener noreferrer"><span class="src-label">automotiveworld.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>实体键回归之后：旋钮的触感、阻尼和背光要重新做，中控台布局也得跟着改</h3>
+        <p>雷达财经 12 月 28 日的分析指出，新国标 2027 年 7 月 1 日实施后，双闪、挡位、除霜除雾等功能必须保留可触摸定位的实体件，按键、旋钮和拨杆要重新开模，触感、阻尼、背光与防水都要按车规来做，还会占用中控台面积，牵动整车内饰重新设计。开模和验证周期通常要一年左右，现在就该在座舱方案里给这些实体触点预留位置，并定义好手感。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.163.com/dy/article/LF8B0ACO0539ARRF.html" target="_blank" rel="noopener noreferrer"><span class="src-label">163.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-28.html" rel="prev"><span class="pager-dir">前一期</span>12月28日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
