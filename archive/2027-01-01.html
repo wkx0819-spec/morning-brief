@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027年1月1日 · 3D、AI 与座舱设计早报</title>
+<meta name="description" content="2027年1月1日：Tambora：借鉴游戏光追复用光照的免费 Blender 渲染引擎；Agnes 3.1：针对 3D 建模强化，一句话生成浏览器里的可交互场景；LG Onspire：行车时显示路况，安全停稳后再展开丰富的内容">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2027年1月1日 · 3D、AI 与座舱设计早报">
+<meta property="og:description" content="2027年1月1日：Tambora：借鉴游戏光追复用光照的免费 Blender 渲染引擎；Agnes 3.1：针对 3D 建模强化，一句话生成浏览器里的可交互场景；LG Onspire：行车时显示路况，安全停稳后再展开丰富的内容">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1d1a'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23c4573a'/%3E%3Crect x='6' y='22' width='20' height='2' fill='%23f7f4ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Morning Brief · 3D / AI / Cockpit</a>
+    <nav class="site-nav" aria-label="站点">
+      <a href="../index.html">最新</a>
+      <a href="../archive/index.html">往期</a>
+    </nav>
+  </div>
+    <p class="crumbs"><a href="../index.html">← 返回首页</a><span aria-hidden="true">/</span><a href="index.html">往期列表</a></p>
+    <h1 class="site-title">3D、AI 与座舱设计早报</h1>
+    <p class="dateline">
+      <time datetime="2027-01-01">2027年1月1日</time>
+      <span class="sep" aria-hidden="true"></span><span>星期五</span>
+      <span class="sep" aria-hidden="true"></span><span>12 条</span>
+      <span class="badge">最新</span>
+    </p>
+    <nav class="toc" aria-label="本期栏目">
+      <ol>
+      <li><a href="#graphics"><span class="toc-no">01</span>3D、引擎与图形学</a></li>
+      <li><a href="#ai"><span class="toc-no">02</span>AI：热门推特与 GitHub</a></li>
+      <li><a href="#cockpit"><span class="toc-no">03</span>3D 座舱、软硬协同与多感官体验</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="section" id="graphics" aria-labelledby="graphics-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">01</span>
+      <h2 id="graphics-title">3D、引擎与图形学</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Tambora：借鉴游戏光追复用光照的免费 Blender 渲染引擎</h3>
+        <p>独立开发者 ZDisket 开源了 Blender 渲染引擎 Tambora，它像现代游戏一样复用光照信息，再由 AI 降噪补全画面，兼容 Cycles 的材质和灯光，调整灯光或移动物体时可以实时看到光追预览。它适合快速推敲场景布光和动画节奏，不过目前只支持 Windows 和 Linux，需要 Blender 5.3。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/" target="_blank" rel="noopener noreferrer"><span class="src-label">wccftech.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/ZDisket/Tambora" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/ZDisket/Tambora</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Snowy Cabin：积雪会慢慢覆盖屋顶的 Unreal Engine 实时场景</h3>
+        <p>Unreal Engine 官方推荐了环境美术师 Tashlz 用 UE 5.7 独立完成的 Snowy Cabin 实时场景，灵感来自 Terry Dong 的中世纪老屋作品，作者用泥土与积雪叠加的地形材质和 SpeedTree 植被表现自然差异，并用 Niagara 和蓝图让雪持续堆积在屋顶等表面。把天气做成随时间改变环境外观的动态过程，可以为 3D 车机场景中的季节和天气效果提供参考。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/UnrealEngine/status/2138651986056851756" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/UnrealEngine</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>PRIMAL：用粗细不一的描边和手绘贴图还原漫画感的 3D 角色</h3>
+        <p>Quentin Pinaud 拆解了漫画风格的 3D 半身角色 PRIMAL，他先从概念图提取黑白明暗，再用渐变色和手绘笔触完成贴图，最后在 Blender 中制作可调整粗细的黑色外轮廓。先定明暗体积再上色、让描边模拟手绘线条的做法，适合用来设计风格化的 3D 角色或界面图标。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Frutiger Space：明亮光泽与云端河流组成的千禧年未来风世界</h3>
+        <p>Studio Ginestra 的合作游戏 Frutiger Space 采用 2000 年代的 Frutiger Aero 美学，以明亮色彩、光泽材质和拟物化元素营造乐观的未来感，玩家可以在家园里布置瀑布和水池，云层之上还有河流，游戏将于 1 月 12 日推出免费试玩版。这种把自然景观与光滑科技材质结合的视觉语言，适合用作怀旧主题界面或展示场景的风格参考。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://80.lv/articles/check-out-this-nostalgic-game-inspired-by-the-2000s-frutiger-aero-aesthetic/" target="_blank" rel="noopener noreferrer"><span class="src-label">80.lv</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="ai" aria-labelledby="ai-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">02</span>
+      <h2 id="ai-title">AI：热门推特与 GitHub</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>Agnes 3.1：针对 3D 建模强化，一句话生成浏览器里的可交互场景</h3>
+        <p>Agnes AI 发布了多模态模型 Agnes 3.1 Pro，同时推出可免费试用的轻量版 Agnes 3.1 Flash，Pro 版能根据文字生成实时运行的网页 3D 场景，并对照渲染结果或参考照片反复修正几何形状、比例和细节，官方建议上传一到三张不同角度的参考图。这与先提需求、再看渲染图迭代的设计流程很接近，可以用来快速验证 3D 空间创意。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/agnesai_sapiens/status/2138698646824862025" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/agnesai_sapiens</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Qwen-Audio-4：同一音色可切换不同说话方式，语音对话可边听边说</h3>
+        <p>阿里千问发布了 Qwen-Audio-4 系列的三个语音模型，分别负责实时对话、语音识别和语音合成，其中对话模型可以同时听和说，语音合成支持 138 种语言，并能分别控制音色和说话风格。设计虚拟车载助手或品牌角色时，可以保持同一个声音，再根据迎宾、提醒或休息等场景调整语气。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://x.com/Alibaba_Qwen/status/2138470285439598687" target="_blank" rel="noopener noreferrer"><span class="src-label">x.com/Alibaba_Qwen</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>OpenSceneAnything：把一段视频变成物体可单独编辑的 Blender 场景</h3>
+        <p>新开源的 OpenSceneAnything 是根据 SceneAnything 论文自行实现的非官方项目，智能体从一段视频中重建 Blender 场景，生成分别命名的网格、程序化材质和匹配画面的太阳光，演示中可以移除长椅或改变太阳位置。想把手机拍下的真实空间改造成可编辑的 3D 原型时，可以试试这个流程。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/rohanarun/OpenSceneAnything" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/rohanarun/OpenSceneAnything</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>Unslop Dashboard：让 Claude 按统一规则整理 AI 生成的数据面板</h3>
+        <p>Unslop Dashboard 是一套 Claude 技能，作者把自己在 Figma 中设计的面板规范整理成间距、色彩、图标、字体和图表五个方面的规则，输入代码、截图或 Figma 画框即可整理 AI 生成的界面，并在最后核对数据是否保持不变。它适合在制作快速原型时整理界面，你也可以把团队自己的设计规范做成类似的技能，让智能体输出更统一的视觉风格。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://github.com/yasirnoori/unslop-dashboard" target="_blank" rel="noopener noreferrer"><span class="src-label">github.com/yasirnoori/unslop-dashboard</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <section class="section" id="cockpit" aria-labelledby="cockpit-title">
+    <header class="section-head">
+      <span class="section-no" aria-hidden="true">03</span>
+      <h2 id="cockpit-title">3D 座舱、软硬协同与多感官体验</h2>
+    </header>
+    <ol class="items">
+      <li class="item">
+        <h3>LG Onspire：行车时显示路况，安全停稳后再展开丰富的内容</h3>
+        <p>LG 宣布将在 CES 2027 推出整合车载 AI、硬件和软件的 LG Onspire，中央智能体根据车内外情况协调各个功能，宽幅抬头显示和可变显示界面会随驾驶状态调整内容，演示场景中，行驶时优先显示交通信息，车辆安全停稳后才展示更丰富的赛事预览。按行驶与停车状态切换信息密度，是车内多屏内容和交互层级设计的实用思路。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.prnewswire.com/news-releases/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle-302975684.html" target="_blank" rel="noopener noreferrer"><span class="src-label">prnewswire.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>阿维塔 T09：机械按摩座椅模拟中式手法，吸顶屏随躺卧视角调整角度</h3>
+        <p>阿维塔公布了 T09 的座舱配置，主驾第二代 4D 机械按摩座椅通过可移动的机械按摩臂模拟揉、按、敲、推、拿等中式手法，座椅可以组合成贵妃椅或约 2 米长的睡眠空间，吸顶屏也能滑动并按躺卧视角调整角度。座椅姿态与屏幕位置一起变化，说明车内休息场景需要把家具式的空间布局和显示设备作为一个整体来设计。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.ithome.com/1/050/379.htm" target="_blank" rel="noopener noreferrer"><span class="src-label">ithome.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>保时捷车主自制 EVA 风格车机：复古未来感界面接入真实车辆数据</h3>
+        <p>一位保时捷老车车主用安卓车机改装出《新世纪福音战士》风格的界面，他向 Google Gemini 提供了数十张参考图和动图以及详细标注，并通过蓝牙 OBD 适配器读取车辆数据，在这套复古未来感的电脑图形界面上显示。这个案例展示了如何用参考图和详细标注引导 AI，快速制作具有鲜明视觉风格、并能读取真实车辆数据的个性化车机原型。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.thesupercarblog.com/porsche-owner-uses-ai-to-create-coolest-anime-inspired-infotainment-system/" target="_blank" rel="noopener noreferrer"><span class="src-label">thesupercarblog.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+      <li class="item">
+        <h3>AiPod Clip：把语音指令和指纹确认分开的 AI 穿戴设备概念</h3>
+        <p>设计师 Antonio De Rosa 的 AiPod Clip 是一个参考 iPod nano 造型的 AI 穿戴概念，设备侧面的操作键用于语音对话，另一个指纹按键专门用于确认付款等敏感操作，背部夹子还可以折成底座放到桌上。把发起任务和最终确认分配给触感不同的实体按键，可以为需要减少误操作的实体交互产品提供参考。</p>
+        <ul class="sources" aria-label="来源">
+          <li><a href="https://www.yankodesign.com/2026/12/30/this-ipod-nano-inspired-ai-wearable-wants-to-keep-your-ai-agents-in-check/" target="_blank" rel="noopener noreferrer"><span class="src-label">yankodesign.com</span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="相邻日期">
+    <a class="pager-older" href="2026-12-31.html" rel="prev"><span class="pager-dir">前一期</span>12月31日</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本页为基于公开信息源整理的公开简报，内容以原文为准。</p>
+    <p class="footer-links"><a href="../index.html">最新一期</a><span aria-hidden="true"> · </span><a href="../archive/index.html">往期列表</a></p>
+  </div>
+</footer>
+</body>
+</html>
